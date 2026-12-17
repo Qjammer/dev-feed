@@ -1,0 +1,288 @@
+[
+  {
+    "url": "https://api.github.com/repos/Example-Org/classroom/pulls/comments/4258849371",
+    "pull_request_review_id": 5503788491,
+    "id": 4258849371,
+    "node_id": "PRRC_kwDOS3OsEs792OJb",
+    "diff_hunk": "Synthetic text 511",
+    "path": "app/src/example.ts",
+    "commit_id": "fb9ecc7426b5f60aae60ff4a087482df1b29960a",
+    "original_commit_id": "a5d0192ee37de0732e0ba3e7b78126a28cddaf11",
+    "user": {
+      "login": "bob",
+      "id": 126003526,
+      "node_id": "U_kgDOB4KpRg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126003526?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/bob",
+      "html_url": "https://github.com/bob",
+      "followers_url": "https://api.github.com/users/bob/followers",
+      "following_url": "https://api.github.com/users/bob/following{/other_user}",
+      "gists_url": "https://api.github.com/users/bob/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/bob/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/bob/subscriptions",
+      "organizations_url": "https://api.github.com/users/bob/orgs",
+      "repos_url": "https://api.github.com/users/bob/repos",
+      "events_url": "https://api.github.com/users/bob/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/bob/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "Synthetic comment",
+    "created_at": "2026-10-13T12:52:25Z",
+    "updated_at": "2026-10-13T12:53:42Z",
+    "html_url": "https://github.com/Example-Org/classroom/pull/1074#discussion_r4258849371",
+    "pull_request_url": "https://api.github.com/repos/Example-Org/classroom/pulls/1074",
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/Example-Org/classroom/pulls/comments/4258849371"
+      },
+      "html": {
+        "href": "https://github.com/Example-Org/classroom/pull/1074#discussion_r4258849371"
+      },
+      "pull_request": {
+        "href": "https://api.github.com/repos/Example-Org/classroom/pulls/1074"
+      }
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/Example-Org/classroom/pulls/comments/4258849371/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "start_line": null,
+    "original_start_line": null,
+    "start_side": null,
+    "line": 6,
+    "original_line": 6,
+    "side": "RIGHT",
+    "author_association": "MEMBER",
+    "original_position": 6,
+    "position": 6,
+    "subject_type": "line",
+    "is_copilot_code_review": false,
+    "copilot_code_review_sources": []
+  },
+  {
+    "url": "https://api.github.com/repos/Example-Org/classroom/pulls/comments/4258861426",
+    "pull_request_review_id": 5503788491,
+    "id": 4258861426,
+    "node_id": "PRRC_kwDOS3OsEs792RFy",
+    "diff_hunk": "Synthetic text 512",
+    "path": "docs/notes.md",
+    "commit_id": "a5d0192ee37de0732e0ba3e7b78126a28cddaf11",
+    "original_commit_id": "a5d0192ee37de0732e0ba3e7b78126a28cddaf11",
+    "user": {
+      "login": "bob",
+      "id": 126003526,
+      "node_id": "U_kgDOB4KpRg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126003526?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/bob",
+      "html_url": "https://github.com/bob",
+      "followers_url": "https://api.github.com/users/bob/followers",
+      "following_url": "https://api.github.com/users/bob/following{/other_user}",
+      "gists_url": "https://api.github.com/users/bob/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/bob/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/bob/subscriptions",
+      "organizations_url": "https://api.github.com/users/bob/orgs",
+      "repos_url": "https://api.github.com/users/bob/repos",
+      "events_url": "https://api.github.com/users/bob/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/bob/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "Synthetic text 513",
+    "created_at": "2026-10-13T12:53:37Z",
+    "updated_at": "2026-10-13T12:53:42Z",
+    "html_url": "https://github.com/Example-Org/classroom/pull/1074#discussion_r4258861426",
+    "pull_request_url": "https://api.github.com/repos/Example-Org/classroom/pulls/1074",
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/Example-Org/classroom/pulls/comments/4258861426"
+      },
+      "html": {
+        "href": "https://github.com/Example-Org/classroom/pull/1074#discussion_r4258861426"
+      },
+      "pull_request": {
+        "href": "https://api.github.com/repos/Example-Org/classroom/pulls/1074"
+      }
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/Example-Org/classroom/pulls/comments/4258861426/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "start_line": null,
+    "original_start_line": null,
+    "start_side": null,
+    "line": null,
+    "original_line": 15,
+    "side": "RIGHT",
+    "author_association": "MEMBER",
+    "original_position": 6,
+    "position": 1,
+    "subject_type": "line",
+    "is_copilot_code_review": false,
+    "copilot_code_review_sources": []
+  },
+  {
+    "url": "https://api.github.com/repos/Example-Org/classroom/pulls/comments/4269008977",
+    "pull_request_review_id": 5515773244,
+    "id": 4269008977,
+    "node_id": "PRRC_kwDOS3OsEs7-c-hR",
+    "diff_hunk": "Synthetic text 511",
+    "path": "app/src/example.ts",
+    "commit_id": "fb9ecc7426b5f60aae60ff4a087482df1b29960a",
+    "original_commit_id": "a5d0192ee37de0732e0ba3e7b78126a28cddaf11",
+    "user": {
+      "login": "grace",
+      "id": 285663229,
+      "node_id": "U_kgDOEQbf_Q",
+      "avatar_url": "https://avatars.githubusercontent.com/u/285663229?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/grace",
+      "html_url": "https://github.com/grace",
+      "followers_url": "https://api.github.com/users/grace/followers",
+      "following_url": "https://api.github.com/users/grace/following{/other_user}",
+      "gists_url": "https://api.github.com/users/grace/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/grace/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/grace/subscriptions",
+      "organizations_url": "https://api.github.com/users/grace/orgs",
+      "repos_url": "https://api.github.com/users/grace/repos",
+      "events_url": "https://api.github.com/users/grace/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/grace/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "Synthetic text 514",
+    "created_at": "2026-10-14T09:24:58Z",
+    "updated_at": "2026-10-14T09:24:58Z",
+    "html_url": "https://github.com/Example-Org/classroom/pull/1074#discussion_r4269008977",
+    "pull_request_url": "https://api.github.com/repos/Example-Org/classroom/pulls/1074",
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/Example-Org/classroom/pulls/comments/4269008977"
+      },
+      "html": {
+        "href": "https://github.com/Example-Org/classroom/pull/1074#discussion_r4269008977"
+      },
+      "pull_request": {
+        "href": "https://api.github.com/repos/Example-Org/classroom/pulls/1074"
+      }
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/Example-Org/classroom/pulls/comments/4269008977/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "start_line": null,
+    "original_start_line": null,
+    "start_side": null,
+    "line": 6,
+    "original_line": 6,
+    "side": "RIGHT",
+    "in_reply_to_id": 4258849371,
+    "author_association": "MEMBER",
+    "original_position": 6,
+    "position": 6,
+    "subject_type": "line",
+    "is_copilot_code_review": false,
+    "copilot_code_review_sources": []
+  },
+  {
+    "url": "https://api.github.com/repos/Example-Org/classroom/pulls/comments/4269010952",
+    "pull_request_review_id": 5515775901,
+    "id": 4269010952,
+    "node_id": "PRRC_kwDOS3OsEs7-c_AI",
+    "diff_hunk": "Synthetic text 512",
+    "path": "docs/notes.md",
+    "commit_id": "a5d0192ee37de0732e0ba3e7b78126a28cddaf11",
+    "original_commit_id": "a5d0192ee37de0732e0ba3e7b78126a28cddaf11",
+    "user": {
+      "login": "grace",
+      "id": 285663229,
+      "node_id": "U_kgDOEQbf_Q",
+      "avatar_url": "https://avatars.githubusercontent.com/u/285663229?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/grace",
+      "html_url": "https://github.com/grace",
+      "followers_url": "https://api.github.com/users/grace/followers",
+      "following_url": "https://api.github.com/users/grace/following{/other_user}",
+      "gists_url": "https://api.github.com/users/grace/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/grace/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/grace/subscriptions",
+      "organizations_url": "https://api.github.com/users/grace/orgs",
+      "repos_url": "https://api.github.com/users/grace/repos",
+      "events_url": "https://api.github.com/users/grace/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/grace/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "body": "added!",
+    "created_at": "2026-10-14T09:25:11Z",
+    "updated_at": "2026-10-14T09:25:11Z",
+    "html_url": "https://github.com/Example-Org/classroom/pull/1074#discussion_r4269010952",
+    "pull_request_url": "https://api.github.com/repos/Example-Org/classroom/pulls/1074",
+    "_links": {
+      "self": {
+        "href": "https://api.github.com/repos/Example-Org/classroom/pulls/comments/4269010952"
+      },
+      "html": {
+        "href": "https://github.com/Example-Org/classroom/pull/1074#discussion_r4269010952"
+      },
+      "pull_request": {
+        "href": "https://api.github.com/repos/Example-Org/classroom/pulls/1074"
+      }
+    },
+    "reactions": {
+      "url": "https://api.github.com/repos/Example-Org/classroom/pulls/comments/4269010952/reactions",
+      "total_count": 0,
+      "+1": 0,
+      "-1": 0,
+      "laugh": 0,
+      "hooray": 0,
+      "confused": 0,
+      "heart": 0,
+      "rocket": 0,
+      "eyes": 0
+    },
+    "start_line": null,
+    "original_start_line": null,
+    "start_side": null,
+    "line": null,
+    "original_line": 15,
+    "side": "RIGHT",
+    "in_reply_to_id": 4258861426,
+    "author_association": "MEMBER",
+    "original_position": 6,
+    "position": 1,
+    "subject_type": "line",
+    "is_copilot_code_review": false,
+    "copilot_code_review_sources": []
+  }
+]

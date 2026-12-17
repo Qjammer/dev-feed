@@ -1,0 +1,55 @@
+{
+  "page": 1,
+  "pagelen": 10,
+  "size": 1,
+  "values": [
+    {
+      "commit": {
+        "hash": "b4b196f7a499cb636e2ee1834723c032277a8c90",
+        "links": {
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform/commits/b4b196f7a499cb636e2ee1834723c032277a8c90"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/b4b196f7a499cb636e2ee1834723c032277a8c90"
+          }
+        },
+        "type": "commit"
+      },
+      "created_on": "2026-10-27T12:34:44.830968+00:00",
+      "description": "",
+      "key": "prs:**:main",
+      "links": {
+        "commit": {
+          "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/b4b196f7a499cb636e2ee1834723c032277a8c90"
+        },
+        "self": {
+          "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/b4b196f7a499cb636e2ee1834723c032277a8c90/statuses/build/prs:**:main"
+        }
+      },
+      "name": "Synthetic text 319",
+      "refname": "synthetic-branch-1",
+      "repository": {
+        "full_name": "example-team/example-platform",
+        "links": {
+          "avatar": {
+            "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+          },
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+          }
+        },
+        "name": "example-platform",
+        "type": "repository",
+        "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+      },
+      "state": "SUCCESSFUL",
+      "type": "build",
+      "updated_on": "2026-10-27T12:44:07.764557+00:00",
+      "url": "https://bitbucket.org/example-team/example-platform/pipelines/results/7647"
+    }
+  ]
+}

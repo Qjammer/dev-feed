@@ -1,0 +1,34 @@
+[project]
+name = "dev-feed"
+version = "0.1.0"
+description = "Local Atom feeds of GitHub and Bitbucket PRs, branches and CI runs, and Jira issues and sprints"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "pydantic-settings>=2.16.3",
+    "uvicorn",
+]
+
+[dependency-groups]
+dev = [
+    "httpx2",
+    "ruff>=0.17.6",
+    "ty>=0.0.108",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+# pyflakes, pycodestyle, import order, pyupgrade, bugbear, simplify, ruff's own and refurb rules, and type annotations
+# on every function.
+select = ["F", "E", "W", "I", "UP", "B", "SIM", "RUF", "FURB", "ANN"]
+# Parsed JSON from the hosts' APIs is Any.
+ignore = ["ANN401"]
+
+[tool.ty.environment]
+python-version = "3.12"

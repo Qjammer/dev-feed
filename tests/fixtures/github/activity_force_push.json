@@ -1,0 +1,32 @@
+[
+  {
+    "id": 50727018987,
+    "node_id": "PSH_kwLOT4OKK88AAAALz5Dh6w",
+    "before": "4aa1ae77a370788fe61f81a699c7a2cf5ddfef74",
+    "after": "af1329ff00588c8f78492d8eccd484d4738f505b",
+    "ref": "synthetic-branch-3",
+    "timestamp": "2026-11-17T18:55:43Z",
+    "activity_type": "force_push",
+    "actor": {
+      "login": "bob",
+      "id": 126003526,
+      "node_id": "U_kgDOB4KpRg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/126003526?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/bob",
+      "html_url": "https://github.com/bob",
+      "followers_url": "https://api.github.com/users/bob/followers",
+      "following_url": "https://api.github.com/users/bob/following{/other_user}",
+      "gists_url": "https://api.github.com/users/bob/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/bob/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/bob/subscriptions",
+      "organizations_url": "https://api.github.com/users/bob/orgs",
+      "repos_url": "https://api.github.com/users/bob/repos",
+      "events_url": "https://api.github.com/users/bob/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/bob/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    }
+  }
+]

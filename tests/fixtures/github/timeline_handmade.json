@@ -1,0 +1,61 @@
+[
+  {
+    "event": "commented",
+    "id": 3400000001,
+    "html_url": "https://github.com/Example-Org/reports/pull/22#issuecomment-3400000001",
+    "body": "Synthetic text 556",
+    "user": {
+      "login": "grace"
+    },
+    "created_at": "2026-10-23T10:00:00Z",
+    "updated_at": "2026-10-23T10:00:00Z"
+  },
+  {
+    "event": "reviewed",
+    "id": 5600000001,
+    "html_url": "https://github.com/Example-Org/reports/pull/22#pullrequestreview-5600000001",
+    "body": "",
+    "state": "commented",
+    "user": {
+      "login": "bob"
+    },
+    "submitted_at": "2026-10-23T10:05:00Z"
+  },
+  {
+    "event": "reviewed",
+    "id": 5600000002,
+    "html_url": "https://github.com/Example-Org/reports/pull/22#pullrequestreview-5600000002",
+    "body": "Synthetic text 557",
+    "state": "changes_requested",
+    "user": {
+      "login": "bob"
+    },
+    "submitted_at": "2026-10-23T10:06:00Z"
+  },
+  {
+    "event": "reviewed",
+    "id": 5600000003,
+    "body": "",
+    "state": "pending",
+    "user": {
+      "login": "alice"
+    },
+    "submitted_at": null
+  },
+  {
+    "event": "closed",
+    "id": 34000000001,
+    "actor": {
+      "login": "alice"
+    },
+    "created_at": "2026-10-23T11:00:00Z"
+  },
+  {
+    "event": "reopened",
+    "id": 34000000002,
+    "actor": {
+      "login": "alice"
+    },
+    "created_at": "2026-10-23T11:30:00Z"
+  }
+]

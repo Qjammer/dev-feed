@@ -1,0 +1,12 @@
+{
+  "id": 8718,
+  "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/agile/1.0/sprint/8718",
+  "state": "active",
+  "name": "Synthetic text 374",
+  "startDate": "2026-11-16T08:40:46.000Z",
+  "endDate": "2026-11-30T08:00:00.000Z",
+  "createdDate": "2026-09-22T12:31:51.278Z",
+  "originBoardId": 11,
+  "goal": "",
+  "autoManaged": "disabled"
+}

@@ -1,0 +1,69 @@
+{
+  "build_number": 6868,
+  "created_on": "2026-11-19T08:54:26.813400506Z",
+  "creator": {
+    "display_name": "Frank Example",
+    "uuid": "{03ec6c4c-90ce-4967-b6d8-4765d9fc7619}"
+  },
+  "run_number": 1,
+  "state": {
+    "name": "IN_PROGRESS",
+    "stage": {
+      "name": "PAUSED",
+      "type": "pipeline_state_in_progress_paused"
+    },
+    "type": "pipeline_state_in_progress"
+  },
+  "target": {
+    "commit": {
+      "hash": "5c3689a728123f438881ad96cc62a75e60c43d44",
+      "links": {
+        "html": {
+          "href": "https://bitbucket.org/example-team/example-pipelines/commits/5c3689a728123f438881ad96cc62a75e60c43d44"
+        },
+        "self": {
+          "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-pipelines/commit/5c3689a728123f438881ad96cc62a75e60c43d44"
+        }
+      },
+      "type": "commit"
+    },
+    "destination": "main",
+    "destination_commit": {
+      "hash": "10f4591955d5",
+      "links": {
+        "html": {
+          "href": "https://bitbucket.org/example-team/example-pipelines/commits/10f4591955d5"
+        },
+        "self": {
+          "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-pipelines/commit/10f4591955d5"
+        }
+      },
+      "type": "commit"
+    },
+    "pullrequest": {
+      "draft": false,
+      "id": 1542,
+      "links": {
+        "html": {
+          "href": "https://bitbucket.org/example-team/example-pipelines/pull-requests/1542"
+        },
+        "self": {
+          "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-pipelines/pullrequests/1542"
+        }
+      },
+      "queued": false,
+      "title": "Synthetic text 330",
+      "type": "pullrequest"
+    },
+    "selector": {
+      "pattern": "**",
+      "type": "pull-requests"
+    },
+    "source": "synthetic-branch-2",
+    "type": "pipeline_pullrequest_target"
+  },
+  "trigger": {
+    "name": "PUSH"
+  },
+  "uuid": "{12697b48-37da-41a1-9753-d9019ccb5722}"
+}

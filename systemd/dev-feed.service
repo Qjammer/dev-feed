@@ -1,0 +1,9 @@
+[Unit]
+Description=dev-feed: serve activity feeds (started by dev-feed.socket on the first request)
+Requires=dev-feed.socket
+
+[Service]
+Type=simple
+WorkingDirectory=@REPO@
+ExecStart=@REPO@/.venv/bin/python -m dev_feed
+Nice=10

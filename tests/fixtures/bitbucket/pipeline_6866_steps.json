@@ -1,0 +1,174 @@
+{
+  "values": [
+    {
+      "completed_on": "2026-11-19T08:33:51.556507664Z",
+      "name": "Bake",
+      "started_on": "2026-11-19T08:32:37.517432582Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_automatic"
+      },
+      "uuid": "{edbb3df2-72c6-417c-bedb-f69301927a4e}"
+    },
+    {
+      "completed_on": "2026-11-19T08:35:25.963618208Z",
+      "name": "Check",
+      "started_on": "2026-11-19T08:34:12.839632132Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_automatic"
+      },
+      "uuid": "{df79e703-3d34-4c88-8b41-48968d60dda1}"
+    },
+    {
+      "completed_on": "2026-11-19T08:35:20.204606041Z",
+      "name": "Synthetic text 345",
+      "started_on": "2026-11-19T08:34:11.192221355Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_automatic"
+      },
+      "uuid": "{bf98214f-e905-4d66-84c7-eb62e3b4d135}"
+    },
+    {
+      "completed_on": "2026-11-19T08:37:39.432018607Z",
+      "name": "Synthetic text 346",
+      "started_on": "2026-11-19T08:34:11.503211035Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_automatic"
+      },
+      "uuid": "{2deb92e8-3c32-431d-97bf-40a24c2cabff}"
+    },
+    {
+      "completed_on": "2026-11-19T08:46:33.77966951Z",
+      "name": "Synthetic text 347",
+      "started_on": "2026-11-19T08:34:19.323198454Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_automatic"
+      },
+      "uuid": "{194ab21f-1c33-45b5-a9d9-c44c2cd1dffc}"
+    },
+    {
+      "completed_on": "2026-11-19T08:49:12.373024626Z",
+      "name": "Synthetic text 348",
+      "started_on": "2026-11-19T08:46:51.365203666Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_automatic"
+      },
+      "uuid": "{2ec6ad61-aecd-4e3b-9011-7366a14ccc49}"
+    },
+    {
+      "completed_on": "2026-11-19T08:47:56.556784837Z",
+      "name": "Synthetic text 349",
+      "started_on": "2026-11-19T08:46:53.648672325Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_automatic"
+      },
+      "uuid": "{cfa77781-89ad-4c99-bd17-991511d826e9}"
+    },
+    {
+      "completed_on": "2026-11-19T08:51:15.814150536Z",
+      "name": "Synthetic text 355",
+      "started_on": "2026-11-19T08:49:48.138445338Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_manual"
+      },
+      "uuid": "{8daeb1d9-0284-4c9f-8102-d747a3e3fb8b}"
+    },
+    {
+      "completed_on": "2026-11-19T08:51:10.329266117Z",
+      "name": "Synthetic text 356",
+      "started_on": "2026-11-19T08:49:53.954795013Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_manual"
+      },
+      "uuid": "{f0c5e072-86bb-4664-b537-1039cb839891}"
+    },
+    {
+      "completed_on": "2026-11-19T08:52:34.170095693Z",
+      "name": "Synthetic text 357",
+      "started_on": "2026-11-19T08:51:34.85513766Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_automatic"
+      },
+      "uuid": "{4765df81-8a96-4d39-a1f5-e3aa5b2e4081}"
+    }
+  ]
+}

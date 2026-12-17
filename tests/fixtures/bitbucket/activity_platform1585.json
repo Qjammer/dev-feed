@@ -1,0 +1,1555 @@
+{
+  "pagelen": 50,
+  "values": [
+    {
+      "pull_request": {
+        "draft": false,
+        "id": 1585,
+        "links": {
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585"
+          }
+        },
+        "queued": false,
+        "title": "Synthetic text 332",
+        "type": "pullrequest"
+      },
+      "update": {
+        "author": {
+          "account_id": "602a43dcdb8be90069f0aa30",
+          "display_name": "Bob Example",
+          "links": {
+            "avatar": {
+              "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/PF-3.png"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D"
+            }
+          },
+          "nickname": "Bob Example",
+          "type": "user",
+          "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+        },
+        "changes": {
+          "status": {
+            "new": "fulfilled",
+            "old": "open"
+          }
+        },
+        "date": "2026-10-27T08:40:50.157097+00:00",
+        "description": "Synthetic text 333",
+        "destination": {
+          "branch": {
+            "name": "main"
+          },
+          "commit": {
+            "hash": "f73acfa9af9f",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/f73acfa9af9f"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/f73acfa9af9f"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "details": "",
+        "draft": false,
+        "queued": false,
+        "reason": "",
+        "reviewers": [
+          {
+            "account_id": "5d8ccab2090bd70dc49ada98",
+            "display_name": "Alice Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RO-0.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D"
+              }
+            },
+            "nickname": "Alice Example",
+            "type": "user",
+            "uuid": "{d081eec8-2c51-4d24-b70d-cd6dce4c7e7a}"
+          },
+          {
+            "account_id": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+            "display_name": "Grace Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CG-6.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D"
+              }
+            },
+            "nickname": "Grace Example",
+            "type": "user",
+            "uuid": "{4717e213-c1d8-44c4-aa03-c39687000e0e}"
+          }
+        ],
+        "source": {
+          "branch": {
+            "name": "Synthetic text 334"
+          },
+          "commit": {
+            "hash": "f6f3e7fe73b5",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/f6f3e7fe73b5"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/f6f3e7fe73b5"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "state": "MERGED",
+        "title": "Synthetic text 332"
+      }
+    },
+    {
+      "comment": {
+        "content": {
+          "html": "Synthetic text 335",
+          "markup": "markdown",
+          "raw": "Synthetic text 336",
+          "type": "rendered"
+        },
+        "created_on": "2026-10-22T08:42:39.131085+00:00",
+        "deleted": false,
+        "id": 887121604,
+        "inline": {},
+        "links": {
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585/_/diff#comment-887121604"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585/comments/887121604"
+          }
+        },
+        "pending": false,
+        "pullrequest": {
+          "draft": false,
+          "id": 1585,
+          "links": {
+            "html": {
+              "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585"
+            }
+          },
+          "queued": false,
+          "title": "Synthetic text 332",
+          "type": "pullrequest"
+        },
+        "resolution": {},
+        "type": "pullrequest_comment",
+        "updated_on": "2026-10-27T08:40:28.735493+00:00",
+        "user": {
+          "account_id": "5d8ccab2090bd70dc49ada98",
+          "display_name": "Alice Example",
+          "links": {
+            "avatar": {
+              "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RO-0.png"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D"
+            }
+          },
+          "nickname": "Alice Example",
+          "type": "user",
+          "uuid": "{d081eec8-2c51-4d24-b70d-cd6dce4c7e7a}"
+        }
+      },
+      "pull_request": {
+        "draft": false,
+        "id": 1585,
+        "links": {
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585"
+          }
+        },
+        "queued": false,
+        "title": "Synthetic text 332",
+        "type": "pullrequest"
+      }
+    },
+    {
+      "pull_request": {
+        "draft": false,
+        "id": 1585,
+        "links": {
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585"
+          }
+        },
+        "queued": false,
+        "title": "Synthetic text 332",
+        "type": "pullrequest"
+      },
+      "update": {
+        "author": {
+          "account_id": "602a43dcdb8be90069f0aa30",
+          "display_name": "Bob Example",
+          "links": {
+            "avatar": {
+              "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/PF-3.png"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D"
+            }
+          },
+          "nickname": "Bob Example",
+          "type": "user",
+          "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+        },
+        "changes": {},
+        "date": "2026-10-27T08:40:23.338685+00:00",
+        "description": "Synthetic text 333",
+        "destination": {
+          "branch": {
+            "name": "main"
+          },
+          "commit": {
+            "hash": "f73acfa9af9f",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/f73acfa9af9f"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/f73acfa9af9f"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "details": "",
+        "draft": false,
+        "queued": false,
+        "reason": "",
+        "reviewers": [
+          {
+            "account_id": "5d8ccab2090bd70dc49ada98",
+            "display_name": "Alice Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RO-0.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D"
+              }
+            },
+            "nickname": "Alice Example",
+            "type": "user",
+            "uuid": "{d081eec8-2c51-4d24-b70d-cd6dce4c7e7a}"
+          },
+          {
+            "account_id": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+            "display_name": "Grace Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CG-6.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D"
+              }
+            },
+            "nickname": "Grace Example",
+            "type": "user",
+            "uuid": "{4717e213-c1d8-44c4-aa03-c39687000e0e}"
+          }
+        ],
+        "source": {
+          "branch": {
+            "name": "Synthetic text 334"
+          },
+          "commit": {
+            "hash": "f6f3e7fe73b5",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/f6f3e7fe73b5"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/f6f3e7fe73b5"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "state": "OPEN",
+        "title": "Synthetic text 332"
+      }
+    },
+    {
+      "pull_request": {
+        "draft": false,
+        "id": 1585,
+        "links": {
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585"
+          }
+        },
+        "queued": false,
+        "title": "Synthetic text 332",
+        "type": "pullrequest"
+      },
+      "update": {
+        "author": {
+          "account_id": "602a43dcdb8be90069f0aa30",
+          "display_name": "Bob Example",
+          "links": {
+            "avatar": {
+              "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/PF-3.png"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D"
+            }
+          },
+          "nickname": "Bob Example",
+          "type": "user",
+          "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+        },
+        "changes": {
+          "description": {
+            "new": "Synthetic text 333",
+            "old": "Synthetic text 337"
+          }
+        },
+        "date": "2026-10-27T08:39:35.773702+00:00",
+        "description": "Synthetic text 333",
+        "destination": {
+          "branch": {
+            "name": "main"
+          },
+          "commit": {
+            "hash": "f73acfa9af9f",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/f73acfa9af9f"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/f73acfa9af9f"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "details": "",
+        "draft": false,
+        "queued": false,
+        "reason": "",
+        "reviewers": [
+          {
+            "account_id": "5d8ccab2090bd70dc49ada98",
+            "display_name": "Alice Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RO-0.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D"
+              }
+            },
+            "nickname": "Alice Example",
+            "type": "user",
+            "uuid": "{d081eec8-2c51-4d24-b70d-cd6dce4c7e7a}"
+          },
+          {
+            "account_id": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+            "display_name": "Grace Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CG-6.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D"
+              }
+            },
+            "nickname": "Grace Example",
+            "type": "user",
+            "uuid": "{4717e213-c1d8-44c4-aa03-c39687000e0e}"
+          }
+        ],
+        "source": {
+          "branch": {
+            "name": "Synthetic text 334"
+          },
+          "commit": {
+            "hash": "a9ee3f466def",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/a9ee3f466def"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/a9ee3f466def"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "state": "OPEN",
+        "title": "Synthetic text 332"
+      }
+    },
+    {
+      "pull_request": {
+        "draft": false,
+        "id": 1585,
+        "links": {
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585"
+          }
+        },
+        "queued": false,
+        "title": "Synthetic text 332",
+        "type": "pullrequest"
+      },
+      "update": {
+        "author": {
+          "account_id": "602a43dcdb8be90069f0aa30",
+          "display_name": "Bob Example",
+          "links": {
+            "avatar": {
+              "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/PF-3.png"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D"
+            }
+          },
+          "nickname": "Bob Example",
+          "type": "user",
+          "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+        },
+        "changes": {
+          "description": {
+            "new": "Synthetic text 337",
+            "old": "Synthetic text 338"
+          }
+        },
+        "date": "2026-10-27T08:35:01.377387+00:00",
+        "description": "Synthetic text 337",
+        "destination": {
+          "branch": {
+            "name": "main"
+          },
+          "commit": {
+            "hash": "f73acfa9af9f",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/f73acfa9af9f"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/f73acfa9af9f"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "details": "",
+        "draft": false,
+        "queued": false,
+        "reason": "",
+        "reviewers": [
+          {
+            "account_id": "5d8ccab2090bd70dc49ada98",
+            "display_name": "Alice Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RO-0.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D"
+              }
+            },
+            "nickname": "Alice Example",
+            "type": "user",
+            "uuid": "{d081eec8-2c51-4d24-b70d-cd6dce4c7e7a}"
+          },
+          {
+            "account_id": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+            "display_name": "Grace Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CG-6.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D"
+              }
+            },
+            "nickname": "Grace Example",
+            "type": "user",
+            "uuid": "{4717e213-c1d8-44c4-aa03-c39687000e0e}"
+          }
+        ],
+        "source": {
+          "branch": {
+            "name": "Synthetic text 334"
+          },
+          "commit": {
+            "hash": "a9ee3f466def",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/a9ee3f466def"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/a9ee3f466def"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "state": "OPEN",
+        "title": "Synthetic text 332"
+      }
+    },
+    {
+      "pull_request": {
+        "draft": false,
+        "id": 1585,
+        "links": {
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585"
+          }
+        },
+        "queued": false,
+        "title": "Synthetic text 332",
+        "type": "pullrequest"
+      },
+      "update": {
+        "author": {
+          "account_id": "602a43dcdb8be90069f0aa30",
+          "display_name": "Bob Example",
+          "links": {
+            "avatar": {
+              "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/PF-3.png"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D"
+            }
+          },
+          "nickname": "Bob Example",
+          "type": "user",
+          "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+        },
+        "changes": {
+          "description": {
+            "new": "Synthetic text 338",
+            "old": "Synthetic text 339"
+          }
+        },
+        "date": "2026-10-26T17:19:29.633418+00:00",
+        "description": "Synthetic text 338",
+        "destination": {
+          "branch": {
+            "name": "main"
+          },
+          "commit": {
+            "hash": "f73acfa9af9f",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/f73acfa9af9f"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/f73acfa9af9f"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "details": "",
+        "draft": false,
+        "queued": false,
+        "reason": "",
+        "reviewers": [
+          {
+            "account_id": "5d8ccab2090bd70dc49ada98",
+            "display_name": "Alice Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RO-0.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D"
+              }
+            },
+            "nickname": "Alice Example",
+            "type": "user",
+            "uuid": "{d081eec8-2c51-4d24-b70d-cd6dce4c7e7a}"
+          },
+          {
+            "account_id": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+            "display_name": "Grace Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CG-6.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D"
+              }
+            },
+            "nickname": "Grace Example",
+            "type": "user",
+            "uuid": "{4717e213-c1d8-44c4-aa03-c39687000e0e}"
+          }
+        ],
+        "source": {
+          "branch": {
+            "name": "Synthetic text 334"
+          },
+          "commit": {
+            "hash": "a9ee3f466def",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/a9ee3f466def"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/a9ee3f466def"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "state": "OPEN",
+        "title": "Synthetic text 332"
+      }
+    },
+    {
+      "pull_request": {
+        "draft": false,
+        "id": 1585,
+        "links": {
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585"
+          }
+        },
+        "queued": false,
+        "title": "Synthetic text 332",
+        "type": "pullrequest"
+      },
+      "update": {
+        "author": {
+          "account_id": "602a43dcdb8be90069f0aa30",
+          "display_name": "Bob Example",
+          "links": {
+            "avatar": {
+              "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/PF-3.png"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D"
+            }
+          },
+          "nickname": "Bob Example",
+          "type": "user",
+          "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+        },
+        "changes": {},
+        "date": "2026-10-26T17:18:57.063846+00:00",
+        "description": "Synthetic text 339",
+        "destination": {
+          "branch": {
+            "name": "main"
+          },
+          "commit": {
+            "hash": "f73acfa9af9f",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/f73acfa9af9f"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/f73acfa9af9f"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "details": "",
+        "draft": false,
+        "queued": false,
+        "reason": "",
+        "reviewers": [
+          {
+            "account_id": "5d8ccab2090bd70dc49ada98",
+            "display_name": "Alice Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RO-0.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D"
+              }
+            },
+            "nickname": "Alice Example",
+            "type": "user",
+            "uuid": "{d081eec8-2c51-4d24-b70d-cd6dce4c7e7a}"
+          },
+          {
+            "account_id": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+            "display_name": "Grace Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CG-6.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D"
+              }
+            },
+            "nickname": "Grace Example",
+            "type": "user",
+            "uuid": "{4717e213-c1d8-44c4-aa03-c39687000e0e}"
+          }
+        ],
+        "source": {
+          "branch": {
+            "name": "Synthetic text 334"
+          },
+          "commit": {
+            "hash": "a9ee3f466def",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/a9ee3f466def"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/a9ee3f466def"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "state": "OPEN",
+        "title": "Synthetic text 332"
+      }
+    },
+    {
+      "comment": {
+        "content": {
+          "html": "Synthetic text 340",
+          "markup": "markdown",
+          "raw": "Synthetic text 341",
+          "type": "rendered"
+        },
+        "created_on": "2026-10-26T11:00:17.657090+00:00",
+        "deleted": false,
+        "id": 888817896,
+        "inline": {},
+        "links": {
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585/_/diff#comment-888817896"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585/comments/888817896"
+          }
+        },
+        "parent": {
+          "id": 887121604,
+          "links": {
+            "html": {
+              "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585/_/diff#comment-887121604"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585/comments/887121604"
+            }
+          }
+        },
+        "pending": false,
+        "pullrequest": {
+          "draft": false,
+          "id": 1585,
+          "links": {
+            "html": {
+              "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585"
+            }
+          },
+          "queued": false,
+          "title": "Synthetic text 332",
+          "type": "pullrequest"
+        },
+        "type": "pullrequest_comment",
+        "updated_on": "2026-10-26T11:00:17.663359+00:00",
+        "user": {
+          "account_id": "602a43dcdb8be90069f0aa30",
+          "display_name": "Bob Example",
+          "links": {
+            "avatar": {
+              "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/PF-3.png"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D"
+            }
+          },
+          "nickname": "Bob Example",
+          "type": "user",
+          "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+        }
+      },
+      "pull_request": {
+        "draft": false,
+        "id": 1585,
+        "links": {
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585"
+          }
+        },
+        "queued": false,
+        "title": "Synthetic text 332",
+        "type": "pullrequest"
+      }
+    },
+    {
+      "pull_request": {
+        "draft": false,
+        "id": 1585,
+        "links": {
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585"
+          }
+        },
+        "queued": false,
+        "title": "Synthetic text 332",
+        "type": "pullrequest"
+      },
+      "update": {
+        "author": {
+          "account_id": "602a43dcdb8be90069f0aa30",
+          "display_name": "Bob Example",
+          "links": {
+            "avatar": {
+              "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/PF-3.png"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D"
+            }
+          },
+          "nickname": "Bob Example",
+          "type": "user",
+          "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+        },
+        "changes": {},
+        "date": "2026-10-26T10:52:34.075879+00:00",
+        "description": "Synthetic text 339",
+        "destination": {
+          "branch": {
+            "name": "main"
+          },
+          "commit": {
+            "hash": "7de83597cfdd",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/7de83597cfdd"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/7de83597cfdd"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "details": "",
+        "draft": false,
+        "queued": false,
+        "reason": "",
+        "reviewers": [
+          {
+            "account_id": "5d8ccab2090bd70dc49ada98",
+            "display_name": "Alice Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RO-0.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D"
+              }
+            },
+            "nickname": "Alice Example",
+            "type": "user",
+            "uuid": "{d081eec8-2c51-4d24-b70d-cd6dce4c7e7a}"
+          },
+          {
+            "account_id": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+            "display_name": "Grace Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CG-6.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D"
+              }
+            },
+            "nickname": "Grace Example",
+            "type": "user",
+            "uuid": "{4717e213-c1d8-44c4-aa03-c39687000e0e}"
+          }
+        ],
+        "source": {
+          "branch": {
+            "name": "Synthetic text 334"
+          },
+          "commit": {
+            "hash": "e1f4dc898f3e",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/e1f4dc898f3e"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/e1f4dc898f3e"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "state": "OPEN",
+        "title": "Synthetic text 332"
+      }
+    },
+    {
+      "pull_request": {
+        "draft": false,
+        "id": 1585,
+        "links": {
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585"
+          }
+        },
+        "queued": false,
+        "title": "Synthetic text 332",
+        "type": "pullrequest"
+      },
+      "update": {
+        "author": {
+          "account_id": "602a43dcdb8be90069f0aa30",
+          "display_name": "Bob Example",
+          "links": {
+            "avatar": {
+              "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/PF-3.png"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D"
+            }
+          },
+          "nickname": "Bob Example",
+          "type": "user",
+          "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+        },
+        "changes": {
+          "reviewers": {
+            "added": [
+              {
+                "account_id": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+                "display_name": "Grace Example",
+                "links": {
+                  "avatar": {
+                    "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CG-6.png"
+                  },
+                  "html": {
+                    "href": "https://bitbucket.org/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D/"
+                  },
+                  "self": {
+                    "href": "https://api.bitbucket.org/2.0/users/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D"
+                  }
+                },
+                "nickname": "Grace Example",
+                "type": "user",
+                "uuid": "{4717e213-c1d8-44c4-aa03-c39687000e0e}"
+              },
+              {
+                "account_id": "5d8ccab2090bd70dc49ada98",
+                "display_name": "Alice Example",
+                "links": {
+                  "avatar": {
+                    "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RO-0.png"
+                  },
+                  "html": {
+                    "href": "https://bitbucket.org/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D/"
+                  },
+                  "self": {
+                    "href": "https://api.bitbucket.org/2.0/users/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D"
+                  }
+                },
+                "nickname": "Alice Example",
+                "type": "user",
+                "uuid": "{d081eec8-2c51-4d24-b70d-cd6dce4c7e7a}"
+              }
+            ]
+          }
+        },
+        "date": "2026-10-19T15:34:14.244972+00:00",
+        "description": "Synthetic text 339",
+        "destination": {
+          "branch": {
+            "name": "main"
+          },
+          "commit": {
+            "hash": "f5fd22d229b5",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/f5fd22d229b5"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/f5fd22d229b5"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "details": "",
+        "draft": false,
+        "queued": false,
+        "reason": "",
+        "reviewers": [
+          {
+            "account_id": "5d8ccab2090bd70dc49ada98",
+            "display_name": "Alice Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RO-0.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7Bd081eec8-2c51-4d24-b70d-cd6dce4c7e7a%7D"
+              }
+            },
+            "nickname": "Alice Example",
+            "type": "user",
+            "uuid": "{d081eec8-2c51-4d24-b70d-cd6dce4c7e7a}"
+          },
+          {
+            "account_id": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+            "display_name": "Grace Example",
+            "links": {
+              "avatar": {
+                "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CG-6.png"
+              },
+              "html": {
+                "href": "https://bitbucket.org/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D/"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/users/%7B4717e213-c1d8-44c4-aa03-c39687000e0e%7D"
+              }
+            },
+            "nickname": "Grace Example",
+            "type": "user",
+            "uuid": "{4717e213-c1d8-44c4-aa03-c39687000e0e}"
+          }
+        ],
+        "source": {
+          "branch": {
+            "name": "Synthetic text 334"
+          },
+          "commit": {
+            "hash": "9ea8c9dc0dd5",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/9ea8c9dc0dd5"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/9ea8c9dc0dd5"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "state": "OPEN",
+        "title": "Synthetic text 332"
+      }
+    },
+    {
+      "pull_request": {
+        "draft": false,
+        "id": 1585,
+        "links": {
+          "html": {
+            "href": "https://bitbucket.org/example-team/example-platform/pull-requests/1585"
+          },
+          "self": {
+            "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/pullrequests/1585"
+          }
+        },
+        "queued": false,
+        "title": "Synthetic text 332",
+        "type": "pullrequest"
+      },
+      "update": {
+        "author": {
+          "account_id": "602a43dcdb8be90069f0aa30",
+          "display_name": "Bob Example",
+          "links": {
+            "avatar": {
+              "href": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/PF-3.png"
+            },
+            "html": {
+              "href": "https://bitbucket.org/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D/"
+            },
+            "self": {
+              "href": "https://api.bitbucket.org/2.0/users/%7Bc33e643b-a987-4cfc-9f19-83a794947c73%7D"
+            }
+          },
+          "nickname": "Bob Example",
+          "type": "user",
+          "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+        },
+        "changes": {},
+        "date": "2026-10-19T15:34:13.852227+00:00",
+        "description": "Synthetic text 339",
+        "destination": {
+          "branch": {
+            "name": "main"
+          },
+          "commit": {
+            "hash": "f5fd22d229b5",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/f5fd22d229b5"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/f5fd22d229b5"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "details": "",
+        "draft": false,
+        "queued": false,
+        "reason": "",
+        "reviewers": [],
+        "source": {
+          "branch": {
+            "name": "Synthetic text 334"
+          },
+          "commit": {
+            "hash": "9ea8c9dc0dd5",
+            "links": {
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform/commits/9ea8c9dc0dd5"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform/commit/9ea8c9dc0dd5"
+              }
+            },
+            "type": "commit"
+          },
+          "repository": {
+            "full_name": "example-team/example-platform",
+            "links": {
+              "avatar": {
+                "href": "https://bytebucket.org/ravatar/%7Bc8e8a469-6815-4e71-8409-78dd2ec5138c%7D?ts=php"
+              },
+              "html": {
+                "href": "https://bitbucket.org/example-team/example-platform"
+              },
+              "self": {
+                "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-platform"
+              }
+            },
+            "name": "example-platform",
+            "type": "repository",
+            "uuid": "{c8e8a469-6815-4e71-8409-78dd2ec5138c}"
+          }
+        },
+        "state": "OPEN",
+        "title": "Synthetic text 332"
+      }
+    }
+  ]
+}

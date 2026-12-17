@@ -1,0 +1,212 @@
+{
+  "next": "https://api.bitbucket.org/2.0/repositories/example-team/app/pullrequests?fields=next%2Cvalues.id%2Cvalues.title%2Cvalues.state%2Cvalues.created_on%2Cvalues.updated_on%2Cvalues.comment_count%2Cvalues.description%2Cvalues.author.uuid%2Cvalues.author.display_name%2Cvalues.closed_by.uuid%2Cvalues.closed_by.display_name%2Cvalues.reviewers.uuid%2Cvalues.participants.user.uuid%2Cvalues.participants.role%2Cvalues.participants.approved%2Cvalues.participants.state%2Cvalues.source.commit.hash%2Cvalues.links.html.href%2Cvalues.destination.repository.full_name&pagelen=3&sort=-created_on&state=OPEN&state=MERGED&state=DECLINED&state=SUPERSEDED&page=2",
+  "values": [
+    {
+      "author": {
+        "display_name": "Frank Example",
+        "uuid": "{03ec6c4c-90ce-4967-b6d8-4765d9fc7619}"
+      },
+      "closed_by": null,
+      "comment_count": 0,
+      "created_on": "2026-11-16T16:24:01.480669+00:00",
+      "description": "Synthetic text 325",
+      "destination": {
+        "repository": {
+          "full_name": "example-team/app"
+        }
+      },
+      "id": 833,
+      "links": {
+        "html": {
+          "href": "https://bitbucket.org/example-team/app/pull-requests/833"
+        }
+      },
+      "participants": [
+        {
+          "approved": false,
+          "role": "REVIEWER",
+          "state": null,
+          "user": {
+            "uuid": "{375b369d-efc8-4bd1-8332-28a6d69a6e68}"
+          }
+        },
+        {
+          "approved": false,
+          "role": "REVIEWER",
+          "state": null,
+          "user": {
+            "uuid": "{a7b44146-80fc-4051-bd43-bd857eafb3ac}"
+          }
+        }
+      ],
+      "reviewers": [
+        {
+          "uuid": "{a7b44146-80fc-4051-bd43-bd857eafb3ac}"
+        },
+        {
+          "uuid": "{375b369d-efc8-4bd1-8332-28a6d69a6e68}"
+        }
+      ],
+      "source": {
+        "commit": {
+          "hash": "71bb1bed653a"
+        }
+      },
+      "state": "OPEN",
+      "title": "Synthetic text 324",
+      "updated_on": "2026-11-16T16:48:28.801391+00:00"
+    },
+    {
+      "author": {
+        "display_name": "Bob Example",
+        "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+      },
+      "closed_by": null,
+      "comment_count": 0,
+      "created_on": "2026-11-13T08:39:26.045924+00:00",
+      "description": "Synthetic text 352",
+      "destination": {
+        "repository": {
+          "full_name": "example-team/app"
+        }
+      },
+      "id": 832,
+      "links": {
+        "html": {
+          "href": "https://bitbucket.org/example-team/app/pull-requests/832"
+        }
+      },
+      "participants": [],
+      "reviewers": [],
+      "source": {
+        "commit": {
+          "hash": "94fcc7b25ca3"
+        }
+      },
+      "state": "OPEN",
+      "title": "Synthetic text 353",
+      "updated_on": "2026-11-13T08:49:47.483978+00:00"
+    },
+    {
+      "author": {
+        "display_name": "Ivan Example",
+        "uuid": "{861fac68-0312-4861-bb0c-4f90b0c77b1c}"
+      },
+      "closed_by": {
+        "display_name": "Ivan Example",
+        "uuid": "{861fac68-0312-4861-bb0c-4f90b0c77b1c}"
+      },
+      "comment_count": 0,
+      "created_on": "2026-11-12T13:54:11.411884+00:00",
+      "description": "Synthetic text 900",
+      "destination": {
+        "repository": {
+          "full_name": "example-team/app"
+        }
+      },
+      "id": 831,
+      "links": {
+        "html": {
+          "href": "https://bitbucket.org/example-team/app/pull-requests/831"
+        }
+      },
+      "participants": [
+        {
+          "approved": false,
+          "role": "REVIEWER",
+          "state": null,
+          "user": {
+            "uuid": "{d9f062f0-0e67-4baa-a3f4-dacabab4e292}"
+          }
+        },
+        {
+          "approved": false,
+          "role": "REVIEWER",
+          "state": null,
+          "user": {
+            "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+          }
+        },
+        {
+          "approved": true,
+          "role": "REVIEWER",
+          "state": "approved",
+          "user": {
+            "uuid": "{d081eec8-2c51-4d24-b70d-cd6dce4c7e7a}"
+          }
+        },
+        {
+          "approved": false,
+          "role": "REVIEWER",
+          "state": null,
+          "user": {
+            "uuid": "{4717e213-c1d8-44c4-aa03-c39687000e0e}"
+          }
+        },
+        {
+          "approved": true,
+          "role": "REVIEWER",
+          "state": "approved",
+          "user": {
+            "uuid": "{f659b484-b622-4086-a335-b31acff8e002}"
+          }
+        },
+        {
+          "approved": false,
+          "role": "REVIEWER",
+          "state": null,
+          "user": {
+            "uuid": "{375b369d-efc8-4bd1-8332-28a6d69a6e68}"
+          }
+        },
+        {
+          "approved": true,
+          "role": "PARTICIPANT",
+          "state": "approved",
+          "user": {
+            "uuid": "{861fac68-0312-4861-bb0c-4f90b0c77b1c}"
+          }
+        },
+        {
+          "approved": false,
+          "role": "REVIEWER",
+          "state": null,
+          "user": {
+            "uuid": "{a7b44146-80fc-4051-bd43-bd857eafb3ac}"
+          }
+        }
+      ],
+      "reviewers": [
+        {
+          "uuid": "{d081eec8-2c51-4d24-b70d-cd6dce4c7e7a}"
+        },
+        {
+          "uuid": "{f659b484-b622-4086-a335-b31acff8e002}"
+        },
+        {
+          "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+        },
+        {
+          "uuid": "{a7b44146-80fc-4051-bd43-bd857eafb3ac}"
+        },
+        {
+          "uuid": "{375b369d-efc8-4bd1-8332-28a6d69a6e68}"
+        },
+        {
+          "uuid": "{d9f062f0-0e67-4baa-a3f4-dacabab4e292}"
+        },
+        {
+          "uuid": "{4717e213-c1d8-44c4-aa03-c39687000e0e}"
+        }
+      ],
+      "source": {
+        "commit": {
+          "hash": "d1c09310c6bc"
+        }
+      },
+      "state": "MERGED",
+      "title": "Synthetic text 354",
+      "updated_on": "2026-11-12T17:00:44.199186+00:00"
+    }
+  ]
+}

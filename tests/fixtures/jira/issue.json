@@ -1,0 +1,235 @@
+{
+  "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+  "id": "302280",
+  "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issue/302280",
+  "key": "ABC-10096",
+  "changelog": {
+    "startAt": 0,
+    "maxResults": 2,
+    "total": 2,
+    "histories": [
+      {
+        "id": "2330626",
+        "author": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=557058%3Af58131cb-b67d-43c7-b30d-6b58d40bd077",
+          "accountId": "557058:f58131cb-b67d-43c7-b30d-6b58d40bd077",
+          "avatarUrls": {
+            "48x48": "https://secure.gravatar.com/avatar/600529a9c8bfef89daa848e6db28ed2d?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAJ-0.png",
+            "24x24": "https://secure.gravatar.com/avatar/600529a9c8bfef89daa848e6db28ed2d?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAJ-0.png",
+            "16x16": "https://secure.gravatar.com/avatar/600529a9c8bfef89daa848e6db28ed2d?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAJ-0.png",
+            "32x32": "https://secure.gravatar.com/avatar/600529a9c8bfef89daa848e6db28ed2d?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAJ-0.png"
+          },
+          "displayName": "Automation for Jira",
+          "active": true,
+          "timeZone": "Europe/Madrid",
+          "accountType": "app"
+        },
+        "created": "2026-11-17T13:06:39.759+0100",
+        "items": [
+          {
+            "field": "assignee",
+            "fieldtype": "jira",
+            "fieldId": "assignee",
+            "from": null,
+            "fromString": null,
+            "to": "606c55f63a5163007656bd07",
+            "toString": "Dave Example",
+            "tmpFromAccountId": null,
+            "tmpToAccountId": "606c55f63a5163007656bd07"
+          }
+        ]
+      },
+      {
+        "id": "2330625",
+        "author": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=606c55f63a5163007656bd07",
+          "accountId": "606c55f63a5163007656bd07",
+          "emailAddress": "dave@example.com",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/48",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/24",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/16",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/32"
+          },
+          "displayName": "Dave Example",
+          "active": true,
+          "timeZone": "Europe/Madrid",
+          "accountType": "atlassian"
+        },
+        "created": "2026-11-17T13:06:38.276+0100",
+        "items": [
+          {
+            "field": "status",
+            "fieldtype": "jira",
+            "fieldId": "status",
+            "from": "10030",
+            "fromString": "To Do",
+            "to": "10031",
+            "toString": "Synthetic text 360"
+          }
+        ]
+      }
+    ]
+  },
+  "fields": {
+    "summary": "Synthetic text 424",
+    "issuetype": {
+      "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issuetype/10029",
+      "id": "10029",
+      "description": "Synthetic text 413",
+      "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/universal_avatar/view/type/issuetype/avatar/10316?size=medium",
+      "name": "Subtask",
+      "subtask": true,
+      "avatarId": 10316,
+      "entityId": "79877e15-fa4e-4bf6-80dc-cf5c2673160f",
+      "hierarchyLevel": -1
+    },
+    "parent": {
+      "id": "297717",
+      "key": "ABC-9995",
+      "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issue/297717",
+      "fields": {
+        "summary": "Synthetic text 414",
+        "status": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/status/10031",
+          "description": "Synthetic text 372",
+          "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/",
+          "name": "Synthetic text 360",
+          "id": "10031",
+          "statusCategory": {
+            "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "Synthetic text 360"
+          }
+        },
+        "priority": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/priority/1",
+          "iconUrl": "https://example.atlassian.net/images/icons/priorities/critical.svg",
+          "name": "Critical",
+          "id": "1"
+        },
+        "issuetype": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issuetype/10025",
+          "id": "10025",
+          "description": "Synthetic text 370",
+          "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/universal_avatar/view/type/issuetype/avatar/10315?size=medium",
+          "name": "Story",
+          "subtask": false,
+          "avatarId": 10315,
+          "entityId": "13f088ba-eb49-40e2-b657-e3914523670a",
+          "hierarchyLevel": 0
+        }
+      }
+    },
+    "creator": {
+      "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=602a43dcdb8be90069f0aa30",
+      "accountId": "602a43dcdb8be90069f0aa30",
+      "emailAddress": "bob@example.com",
+      "avatarUrls": {
+        "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/602a43dcdb8be90069f0aa30/b4139767-889b-44ff-8aa8-93d36baf03d6/48",
+        "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/602a43dcdb8be90069f0aa30/b4139767-889b-44ff-8aa8-93d36baf03d6/24",
+        "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/602a43dcdb8be90069f0aa30/b4139767-889b-44ff-8aa8-93d36baf03d6/16",
+        "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/602a43dcdb8be90069f0aa30/b4139767-889b-44ff-8aa8-93d36baf03d6/32"
+      },
+      "displayName": "Bob Example",
+      "active": true,
+      "timeZone": "Europe/Madrid",
+      "accountType": "atlassian"
+    },
+    "created": "2026-11-17T10:14:28.753+0100",
+    "description": null,
+    "comment": {
+      "comments": [
+        {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issue/302280/comment/150378",
+          "id": "150378",
+          "author": {
+            "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=606c55f63a5163007656bd07",
+            "accountId": "606c55f63a5163007656bd07",
+            "emailAddress": "dave@example.com",
+            "avatarUrls": {
+              "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/48",
+              "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/24",
+              "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/16",
+              "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/32"
+            },
+            "displayName": "Dave Example",
+            "active": true,
+            "timeZone": "Europe/Madrid",
+            "accountType": "atlassian"
+          },
+          "body": "Synthetic text 425",
+          "updateAuthor": {
+            "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=606c55f63a5163007656bd07",
+            "accountId": "606c55f63a5163007656bd07",
+            "emailAddress": "dave@example.com",
+            "avatarUrls": {
+              "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/48",
+              "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/24",
+              "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/16",
+              "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/32"
+            },
+            "displayName": "Dave Example",
+            "active": true,
+            "timeZone": "Europe/Madrid",
+            "accountType": "atlassian"
+          },
+          "created": "2026-11-17T13:12:30.733+0100",
+          "updated": "2026-11-17T13:12:30.733+0100",
+          "jsdPublic": true
+        }
+      ],
+      "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issue/302280/comment",
+      "maxResults": 1,
+      "total": 1,
+      "startAt": 0
+    },
+    "reporter": {
+      "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=602a43dcdb8be90069f0aa30",
+      "accountId": "602a43dcdb8be90069f0aa30",
+      "emailAddress": "bob@example.com",
+      "avatarUrls": {
+        "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/602a43dcdb8be90069f0aa30/b4139767-889b-44ff-8aa8-93d36baf03d6/48",
+        "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/602a43dcdb8be90069f0aa30/b4139767-889b-44ff-8aa8-93d36baf03d6/24",
+        "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/602a43dcdb8be90069f0aa30/b4139767-889b-44ff-8aa8-93d36baf03d6/16",
+        "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/602a43dcdb8be90069f0aa30/b4139767-889b-44ff-8aa8-93d36baf03d6/32"
+      },
+      "displayName": "Bob Example",
+      "active": true,
+      "timeZone": "Europe/Madrid",
+      "accountType": "atlassian"
+    },
+    "assignee": {
+      "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=606c55f63a5163007656bd07",
+      "accountId": "606c55f63a5163007656bd07",
+      "emailAddress": "dave@example.com",
+      "avatarUrls": {
+        "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/48",
+        "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/24",
+        "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/16",
+        "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/606c55f63a5163007656bd07/9f7aab3c-34b9-4ecb-9f22-42aa637de149/32"
+      },
+      "displayName": "Dave Example",
+      "active": true,
+      "timeZone": "Europe/Madrid",
+      "accountType": "atlassian"
+    },
+    "updated": "2026-11-17T13:12:30.817+0100",
+    "status": {
+      "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/status/10031",
+      "description": "Synthetic text 372",
+      "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/",
+      "name": "Synthetic text 360",
+      "id": "10031",
+      "statusCategory": {
+        "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/statuscategory/4",
+        "id": 4,
+        "key": "indeterminate",
+        "colorName": "yellow",
+        "name": "Synthetic text 360"
+      }
+    }
+  }
+}

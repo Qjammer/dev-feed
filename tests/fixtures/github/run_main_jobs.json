@@ -1,0 +1,49 @@
+{
+  "jobs": [
+    {
+      "completed_at": "2026-11-19T08:18:30Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/Example-Org/reports/actions/runs/44485725949/job/135428579182",
+      "id": 135428579182,
+      "name": "Test",
+      "started_at": "2026-11-19T08:13:00Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-19T08:13:39Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/Example-Org/reports/actions/runs/44485725949/job/135428579367",
+      "id": 135428579367,
+      "name": "Build",
+      "started_at": "2026-11-19T08:13:00Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-19T08:19:36Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/Example-Org/reports/actions/runs/44485725949/job/135431145324",
+      "id": 135431145324,
+      "name": "Synthetic text 515",
+      "started_at": "2026-11-19T08:18:33Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-19T08:19:18Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/Example-Org/reports/actions/runs/44485725949/job/135431145358",
+      "id": 135431145358,
+      "name": "Synthetic text 516",
+      "started_at": "2026-11-19T08:18:33Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-11-19T08:19:42Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/Example-Org/reports/actions/runs/44485725949/job/135431658781",
+      "id": 135431658781,
+      "name": "Reports",
+      "started_at": "2026-11-19T08:19:38Z",
+      "status": "completed"
+    }
+  ]
+}

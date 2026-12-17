@@ -1,0 +1,10 @@
+{
+  "name": "master",
+  "target": {
+    "date": "2026-11-13T10:31:15+00:00",
+    "hash": "efcc999743e61539fd9186f88ee66ad219036bfb",
+    "repository": {
+      "full_name": "example-team/app"
+    }
+  }
+}

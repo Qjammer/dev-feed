@@ -1,0 +1,1783 @@
+{
+  "issues": [
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "300711",
+      "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issue/300711",
+      "key": "ABC-10031",
+      "changelog": {
+        "startAt": 0,
+        "maxResults": 18,
+        "total": 18,
+        "histories": [
+          {
+            "id": "2330574",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=712020%3A50d565a0-9215-43b9-a606-ce7b3319b29d",
+              "accountId": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+              "emailAddress": "grace@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/32"
+              },
+              "displayName": "Grace Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-17T12:18:55.004+0100",
+            "items": [
+              {
+                "field": "status",
+                "fieldtype": "jira",
+                "fieldId": "status",
+                "from": "10706",
+                "fromString": "Synthetic text 358",
+                "to": "10118",
+                "toString": "QA"
+              }
+            ]
+          },
+          {
+            "id": "2330542",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=712020%3A50d565a0-9215-43b9-a606-ce7b3319b29d",
+              "accountId": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+              "emailAddress": "grace@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/32"
+              },
+              "displayName": "Grace Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-17T11:48:51.700+0100",
+            "items": [
+              {
+                "field": "status",
+                "fieldtype": "jira",
+                "fieldId": "status",
+                "from": "10119",
+                "fromString": "Synthetic text 359",
+                "to": "10706",
+                "toString": "Synthetic text 358"
+              }
+            ]
+          },
+          {
+            "id": "2329435",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=712020%3A50d565a0-9215-43b9-a606-ce7b3319b29d",
+              "accountId": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+              "emailAddress": "grace@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/32"
+              },
+              "displayName": "Grace Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-16T16:27:59.335+0100",
+            "items": [
+              {
+                "field": "status",
+                "fieldtype": "jira",
+                "fieldId": "status",
+                "from": "10031",
+                "fromString": "Synthetic text 360",
+                "to": "10119",
+                "toString": "Synthetic text 359"
+              }
+            ]
+          },
+          {
+            "id": "2328957",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=712020%3A50d565a0-9215-43b9-a606-ce7b3319b29d",
+              "accountId": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+              "emailAddress": "grace@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/32"
+              },
+              "displayName": "Grace Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-16T12:07:41.045+0100",
+            "items": [
+              {
+                "field": "status",
+                "fieldtype": "jira",
+                "fieldId": "status",
+                "from": "10030",
+                "fromString": "To Do",
+                "to": "10031",
+                "toString": "Synthetic text 360"
+              }
+            ]
+          },
+          {
+            "id": "2328956",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=712020%3A50d565a0-9215-43b9-a606-ce7b3319b29d",
+              "accountId": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+              "emailAddress": "grace@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/32"
+              },
+              "displayName": "Grace Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-16T12:07:39.412+0100",
+            "items": [
+              {
+                "field": "assignee",
+                "fieldtype": "jira",
+                "fieldId": "assignee",
+                "from": null,
+                "fromString": null,
+                "to": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+                "toString": "Grace Example",
+                "tmpFromAccountId": null,
+                "tmpToAccountId": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d"
+              }
+            ]
+          },
+          {
+            "id": "2327474",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-16T08:18:47.550+0100",
+            "items": [
+              {
+                "field": "priority",
+                "fieldtype": "jira",
+                "fieldId": "priority",
+                "from": "2",
+                "fromString": "Major",
+                "to": "1",
+                "toString": "Critical"
+              }
+            ]
+          },
+          {
+            "id": "2327473",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-16T08:18:45.526+0100",
+            "items": [
+              {
+                "field": "Rank",
+                "fieldtype": "custom",
+                "fieldId": "customfield_10019",
+                "from": "",
+                "fromString": "",
+                "to": "",
+                "toString": "Synthetic text 361"
+              }
+            ]
+          },
+          {
+            "id": "2327471",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-16T08:18:41.091+0100",
+            "items": [
+              {
+                "field": "Rank",
+                "fieldtype": "custom",
+                "fieldId": "customfield_10019",
+                "from": "",
+                "fromString": "",
+                "to": "",
+                "toString": "Synthetic text 361"
+              }
+            ]
+          },
+          {
+            "id": "2322717",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-12T12:03:05.696+0100",
+            "items": [
+              {
+                "field": "Story point estimate",
+                "fieldtype": "custom",
+                "fieldId": "customfield_10016",
+                "from": null,
+                "fromString": null,
+                "to": null,
+                "toString": "2"
+              }
+            ]
+          },
+          {
+            "id": "2322710",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-12T12:01:32.312+0100",
+            "items": [
+              {
+                "field": "labels",
+                "fieldtype": "jira",
+                "fieldId": "labels",
+                "from": null,
+                "fromString": "",
+                "to": null,
+                "toString": "Synthetic text 362"
+              }
+            ]
+          },
+          {
+            "id": "2322594",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-12T11:44:58.511+0100",
+            "items": [
+              {
+                "field": "Rank",
+                "fieldtype": "custom",
+                "fieldId": "customfield_10019",
+                "from": "",
+                "fromString": "",
+                "to": "",
+                "toString": "Synthetic text 361"
+              }
+            ]
+          },
+          {
+            "id": "2322593",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-12T11:44:57.278+0100",
+            "items": [
+              {
+                "field": "Rank",
+                "fieldtype": "custom",
+                "fieldId": "customfield_10019",
+                "from": "",
+                "fromString": "",
+                "to": "",
+                "toString": "Synthetic text 361"
+              }
+            ]
+          },
+          {
+            "id": "2322592",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-12T11:44:33.870+0100",
+            "items": [
+              {
+                "field": "description",
+                "fieldtype": "jira",
+                "fieldId": "description",
+                "from": null,
+                "fromString": "Synthetic text 363",
+                "to": null,
+                "toString": "Synthetic text 364"
+              }
+            ]
+          },
+          {
+            "id": "2322583",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-12T11:44:25.534+0100",
+            "items": [
+              {
+                "field": "description",
+                "fieldtype": "jira",
+                "fieldId": "description",
+                "from": null,
+                "fromString": "Synthetic text 365",
+                "to": null,
+                "toString": "Synthetic text 363"
+              }
+            ]
+          },
+          {
+            "id": "2322582",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-12T11:44:09.588+0100",
+            "items": [
+              {
+                "field": "description",
+                "fieldtype": "jira",
+                "fieldId": "description",
+                "from": null,
+                "fromString": "Synthetic text 366",
+                "to": null,
+                "toString": "Synthetic text 365"
+              }
+            ]
+          },
+          {
+            "id": "2322568",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-12T11:36:39.707+0100",
+            "items": [
+              {
+                "field": "description",
+                "fieldtype": "jira",
+                "fieldId": "description",
+                "from": null,
+                "fromString": "Synthetic text 367",
+                "to": null,
+                "toString": "Synthetic text 366"
+              }
+            ]
+          },
+          {
+            "id": "2322565",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-12T11:35:18.974+0100",
+            "items": [
+              {
+                "field": "IssueParentAssociation",
+                "fieldtype": "jira",
+                "from": null,
+                "fromString": null,
+                "to": "276476",
+                "toString": "ABC-9867"
+              }
+            ]
+          },
+          {
+            "id": "2318715",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-10T16:30:40.753+0100",
+            "items": [
+              {
+                "field": "description",
+                "fieldtype": "jira",
+                "fieldId": "description",
+                "from": null,
+                "fromString": "Synthetic text 368",
+                "to": null,
+                "toString": "Synthetic text 367"
+              }
+            ]
+          }
+        ]
+      },
+      "fields": {
+        "summary": "Synthetic text 369",
+        "issuetype": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issuetype/10025",
+          "id": "10025",
+          "description": "Synthetic text 370",
+          "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/universal_avatar/view/type/issuetype/avatar/10315?size=medium",
+          "name": "Story",
+          "subtask": false,
+          "avatarId": 10315,
+          "entityId": "13f088ba-eb49-40e2-b657-e3914523670a",
+          "hierarchyLevel": 0
+        },
+        "parent": {
+          "id": "276476",
+          "key": "ABC-9867",
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issue/276476",
+          "fields": {
+            "summary": "Synthetic text 371",
+            "status": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/status/10031",
+              "description": "Synthetic text 372",
+              "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/",
+              "name": "Synthetic text 360",
+              "id": "10031",
+              "statusCategory": {
+                "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/statuscategory/4",
+                "id": 4,
+                "key": "indeterminate",
+                "colorName": "yellow",
+                "name": "Synthetic text 360"
+              }
+            },
+            "priority": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/priority/2",
+              "iconUrl": "https://example.atlassian.net/images/icons/priorities/high.svg",
+              "name": "Major",
+              "id": "2"
+            },
+            "issuetype": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issuetype/10028",
+              "id": "10028",
+              "description": "Synthetic text 373",
+              "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/universal_avatar/view/type/issuetype/avatar/10307?size=medium",
+              "name": "Epic",
+              "subtask": false,
+              "avatarId": 10307,
+              "entityId": "f7e1b21b-2d58-480b-b682-de523d77b279",
+              "hierarchyLevel": 1
+            }
+          }
+        },
+        "creator": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+          "accountId": "5fc503d7d670b8006ef1d374",
+          "emailAddress": "carol@example.com",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+          },
+          "displayName": "Carol Example",
+          "active": true,
+          "timeZone": "Europe/Madrid",
+          "accountType": "atlassian"
+        },
+        "created": "2026-11-10T16:30:13.544+0100",
+        "description": "Synthetic text 364",
+        "reporter": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+          "accountId": "5fc503d7d670b8006ef1d374",
+          "emailAddress": "carol@example.com",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+          },
+          "displayName": "Carol Example",
+          "active": true,
+          "timeZone": "Europe/Madrid",
+          "accountType": "atlassian"
+        },
+        "assignee": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=712020%3A50d565a0-9215-43b9-a606-ce7b3319b29d",
+          "accountId": "712020:50d565a0-9215-43b9-a606-ce7b3319b29d",
+          "emailAddress": "grace@example.com",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/48",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/24",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/16",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/712020:50d565a0-9215-43b9-a606-ce7b3319b29d/919f20b8-a9cf-495a-945a-e49dac750931/32"
+          },
+          "displayName": "Grace Example",
+          "active": true,
+          "timeZone": "Europe/Madrid",
+          "accountType": "atlassian"
+        },
+        "updated": "2026-11-17T12:18:55.004+0100",
+        "status": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/status/10118",
+          "description": "",
+          "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/",
+          "name": "QA",
+          "id": "10118",
+          "statusCategory": {
+            "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "Synthetic text 360"
+          }
+        }
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "297334",
+      "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issue/297334",
+      "key": "ABC-9993",
+      "changelog": {
+        "startAt": 0,
+        "maxResults": 13,
+        "total": 13,
+        "histories": [
+          {
+            "id": "2327972",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-16T09:42:08.785+0100",
+            "items": [
+              {
+                "field": "Sprint",
+                "fieldtype": "custom",
+                "fieldId": "customfield_10020",
+                "from": "8718",
+                "fromString": "Synthetic text 374",
+                "to": "",
+                "toString": ""
+              }
+            ]
+          },
+          {
+            "id": "2322591",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-12T11:44:33.242+0100",
+            "items": [
+              {
+                "field": "status",
+                "fieldtype": "jira",
+                "fieldId": "status",
+                "from": "10030",
+                "fromString": "To Do",
+                "to": "10298",
+                "toString": "Synthetic text 375"
+              },
+              {
+                "field": "resolution",
+                "fieldtype": "jira",
+                "fieldId": "resolution",
+                "from": null,
+                "fromString": null,
+                "to": "10000",
+                "toString": "Done"
+              }
+            ]
+          },
+          {
+            "id": "2322590",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-12T11:44:31.975+0100",
+            "items": [
+              {
+                "field": "Link",
+                "fieldtype": "jira",
+                "from": null,
+                "fromString": null,
+                "to": "ABC-9871",
+                "toString": "Synthetic text 376"
+              }
+            ]
+          },
+          {
+            "id": "2322575",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-12T11:40:22.208+0100",
+            "items": [
+              {
+                "field": "Rank",
+                "fieldtype": "custom",
+                "fieldId": "customfield_10019",
+                "from": "",
+                "fromString": "",
+                "to": "",
+                "toString": "Synthetic text 361"
+              }
+            ]
+          },
+          {
+            "id": "2322551",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-12T11:34:00.195+0100",
+            "items": [
+              {
+                "field": "Rank",
+                "fieldtype": "custom",
+                "fieldId": "customfield_10019",
+                "from": "",
+                "fromString": "",
+                "to": "",
+                "toString": "Synthetic text 361"
+              }
+            ]
+          },
+          {
+            "id": "2318931",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-10T18:17:59.829+0100",
+            "items": [
+              {
+                "field": "Link",
+                "fieldtype": "jira",
+                "from": null,
+                "fromString": null,
+                "to": "REL-4365",
+                "toString": "Synthetic text 377"
+              }
+            ]
+          },
+          {
+            "id": "2318891",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-10T17:55:18.807+0100",
+            "items": [
+              {
+                "field": "description",
+                "fieldtype": "jira",
+                "fieldId": "description",
+                "from": null,
+                "fromString": "Synthetic text 378",
+                "to": null,
+                "toString": "Synthetic text 379"
+              }
+            ]
+          },
+          {
+            "id": "2318889",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-10T17:54:00.996+0100",
+            "items": [
+              {
+                "field": "description",
+                "fieldtype": "jira",
+                "fieldId": "description",
+                "from": null,
+                "fromString": "Synthetic text 380",
+                "to": null,
+                "toString": "Synthetic text 378"
+              }
+            ]
+          },
+          {
+            "id": "2318887",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-10T17:53:39.507+0100",
+            "items": [
+              {
+                "field": "description",
+                "fieldtype": "jira",
+                "fieldId": "description",
+                "from": null,
+                "fromString": "Synthetic text 381",
+                "to": null,
+                "toString": "Synthetic text 380"
+              }
+            ]
+          },
+          {
+            "id": "2318880",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-10T17:50:32.848+0100",
+            "items": [
+              {
+                "field": "Link",
+                "fieldtype": "jira",
+                "from": null,
+                "fromString": null,
+                "to": "REL-4361",
+                "toString": "Synthetic text 382"
+              }
+            ]
+          },
+          {
+            "id": "2318877",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-10T17:50:10.342+0100",
+            "items": [
+              {
+                "field": "summary",
+                "fieldtype": "jira",
+                "fieldId": "summary",
+                "from": null,
+                "fromString": "Synthetic text 383",
+                "to": null,
+                "toString": "Synthetic text 384"
+              },
+              {
+                "field": "description",
+                "fieldtype": "jira",
+                "fieldId": "description",
+                "from": null,
+                "fromString": "Synthetic text 368",
+                "to": null,
+                "toString": "Synthetic text 381"
+              }
+            ]
+          },
+          {
+            "id": "2312375",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-06T11:07:05.929+0100",
+            "items": [
+              {
+                "field": "Rank",
+                "fieldtype": "custom",
+                "fieldId": "customfield_10019",
+                "from": "",
+                "fromString": "",
+                "to": "",
+                "toString": "Synthetic text 361"
+              }
+            ]
+          },
+          {
+            "id": "2312374",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-06T11:07:03.808+0100",
+            "items": [
+              {
+                "field": "IssueParentAssociation",
+                "fieldtype": "jira",
+                "from": null,
+                "fromString": null,
+                "to": "276476",
+                "toString": "ABC-9867"
+              }
+            ]
+          }
+        ]
+      },
+      "fields": {
+        "summary": "Synthetic text 384",
+        "issuetype": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issuetype/10025",
+          "id": "10025",
+          "description": "Synthetic text 370",
+          "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/universal_avatar/view/type/issuetype/avatar/10315?size=medium",
+          "name": "Story",
+          "subtask": false,
+          "avatarId": 10315,
+          "entityId": "13f088ba-eb49-40e2-b657-e3914523670a",
+          "hierarchyLevel": 0
+        },
+        "parent": {
+          "id": "276476",
+          "key": "ABC-9867",
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issue/276476",
+          "fields": {
+            "summary": "Synthetic text 371",
+            "status": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/status/10031",
+              "description": "Synthetic text 372",
+              "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/",
+              "name": "Synthetic text 360",
+              "id": "10031",
+              "statusCategory": {
+                "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/statuscategory/4",
+                "id": 4,
+                "key": "indeterminate",
+                "colorName": "yellow",
+                "name": "Synthetic text 360"
+              }
+            },
+            "priority": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/priority/2",
+              "iconUrl": "https://example.atlassian.net/images/icons/priorities/high.svg",
+              "name": "Major",
+              "id": "2"
+            },
+            "issuetype": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issuetype/10028",
+              "id": "10028",
+              "description": "Synthetic text 373",
+              "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/universal_avatar/view/type/issuetype/avatar/10307?size=medium",
+              "name": "Epic",
+              "subtask": false,
+              "avatarId": 10307,
+              "entityId": "f7e1b21b-2d58-480b-b682-de523d77b279",
+              "hierarchyLevel": 1
+            }
+          }
+        },
+        "creator": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+          "accountId": "5fc503d7d670b8006ef1d374",
+          "emailAddress": "carol@example.com",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+          },
+          "displayName": "Carol Example",
+          "active": true,
+          "timeZone": "Europe/Madrid",
+          "accountType": "atlassian"
+        },
+        "created": "2026-11-03T17:34:41.058+0100",
+        "description": "Synthetic text 379",
+        "reporter": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+          "accountId": "5fc503d7d670b8006ef1d374",
+          "emailAddress": "carol@example.com",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+          },
+          "displayName": "Carol Example",
+          "active": true,
+          "timeZone": "Europe/Madrid",
+          "accountType": "atlassian"
+        },
+        "assignee": null,
+        "updated": "2026-11-16T09:42:08.785+0100",
+        "status": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/status/10298",
+          "description": "",
+          "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/",
+          "name": "Synthetic text 375",
+          "id": "10298",
+          "statusCategory": {
+            "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
+          }
+        }
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "292109",
+      "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issue/292109",
+      "key": "ABC-9920",
+      "changelog": {
+        "startAt": 0,
+        "maxResults": 2,
+        "total": 2,
+        "histories": [
+          {
+            "id": "2273574",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-03T17:32:27.330+0100",
+            "items": [
+              {
+                "field": "Rank",
+                "fieldtype": "custom",
+                "fieldId": "customfield_10019",
+                "from": "",
+                "fromString": "",
+                "to": "",
+                "toString": "Synthetic text 385"
+              }
+            ]
+          },
+          {
+            "id": "2273572",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-03T17:32:26.663+0100",
+            "items": [
+              {
+                "field": "Sprint",
+                "fieldtype": "custom",
+                "fieldId": "customfield_10020",
+                "from": "",
+                "fromString": "",
+                "to": "8839",
+                "toString": "Synthetic text 386"
+              }
+            ]
+          }
+        ]
+      },
+      "fields": {
+        "summary": "Synthetic text 387",
+        "issuetype": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issuetype/10026",
+          "id": "10026",
+          "description": "Synthetic text 388",
+          "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/universal_avatar/view/type/issuetype/avatar/10318?size=medium",
+          "name": "Task",
+          "subtask": false,
+          "avatarId": 10318,
+          "entityId": "411b595a-cfa2-468f-b016-4188439b1392",
+          "hierarchyLevel": 0
+        },
+        "parent": {
+          "id": "276476",
+          "key": "ABC-9867",
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issue/276476",
+          "fields": {
+            "summary": "Synthetic text 371",
+            "status": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/status/10031",
+              "description": "Synthetic text 372",
+              "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/",
+              "name": "Synthetic text 360",
+              "id": "10031",
+              "statusCategory": {
+                "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/statuscategory/4",
+                "id": 4,
+                "key": "indeterminate",
+                "colorName": "yellow",
+                "name": "Synthetic text 360"
+              }
+            },
+            "priority": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/priority/2",
+              "iconUrl": "https://example.atlassian.net/images/icons/priorities/high.svg",
+              "name": "Major",
+              "id": "2"
+            },
+            "issuetype": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issuetype/10028",
+              "id": "10028",
+              "description": "Synthetic text 373",
+              "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/universal_avatar/view/type/issuetype/avatar/10307?size=medium",
+              "name": "Epic",
+              "subtask": false,
+              "avatarId": 10307,
+              "entityId": "f7e1b21b-2d58-480b-b682-de523d77b279",
+              "hierarchyLevel": 1
+            }
+          }
+        },
+        "creator": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+          "accountId": "5fc503d7d670b8006ef1d374",
+          "emailAddress": "carol@example.com",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+          },
+          "displayName": "Carol Example",
+          "active": true,
+          "timeZone": "Europe/Madrid",
+          "accountType": "atlassian"
+        },
+        "created": "2026-10-26T16:49:44.524+0100",
+        "description": "Synthetic text 389",
+        "reporter": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+          "accountId": "5fc503d7d670b8006ef1d374",
+          "emailAddress": "carol@example.com",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+          },
+          "displayName": "Carol Example",
+          "active": true,
+          "timeZone": "Europe/Madrid",
+          "accountType": "atlassian"
+        },
+        "assignee": null,
+        "updated": "2026-11-03T17:32:27.330+0100",
+        "status": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/status/10030",
+          "description": "",
+          "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/",
+          "name": "To Do",
+          "id": "10030",
+          "statusCategory": {
+            "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/statuscategory/2",
+            "id": 2,
+            "key": "new",
+            "colorName": "blue-gray",
+            "name": "To Do"
+          }
+        }
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "292108",
+      "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issue/292108",
+      "key": "ABC-9919",
+      "changelog": {
+        "startAt": 0,
+        "maxResults": 2,
+        "total": 2,
+        "histories": [
+          {
+            "id": "2318920",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-10T18:16:23.951+0100",
+            "items": [
+              {
+                "field": "description",
+                "fieldtype": "jira",
+                "fieldId": "description",
+                "from": null,
+                "fromString": "Synthetic text 390",
+                "to": null,
+                "toString": "Synthetic text 391"
+              }
+            ]
+          },
+          {
+            "id": "2318886",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-10T17:50:41.122+0100",
+            "items": [
+              {
+                "field": "description",
+                "fieldtype": "jira",
+                "fieldId": "description",
+                "from": null,
+                "fromString": "Synthetic text 392",
+                "to": null,
+                "toString": "Synthetic text 390"
+              }
+            ]
+          }
+        ]
+      },
+      "fields": {
+        "summary": "Synthetic text 393",
+        "issuetype": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issuetype/10026",
+          "id": "10026",
+          "description": "Synthetic text 388",
+          "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/universal_avatar/view/type/issuetype/avatar/10318?size=medium",
+          "name": "Task",
+          "subtask": false,
+          "avatarId": 10318,
+          "entityId": "411b595a-cfa2-468f-b016-4188439b1392",
+          "hierarchyLevel": 0
+        },
+        "parent": {
+          "id": "276476",
+          "key": "ABC-9867",
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issue/276476",
+          "fields": {
+            "summary": "Synthetic text 371",
+            "status": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/status/10031",
+              "description": "Synthetic text 372",
+              "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/",
+              "name": "Synthetic text 360",
+              "id": "10031",
+              "statusCategory": {
+                "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/statuscategory/4",
+                "id": 4,
+                "key": "indeterminate",
+                "colorName": "yellow",
+                "name": "Synthetic text 360"
+              }
+            },
+            "priority": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/priority/2",
+              "iconUrl": "https://example.atlassian.net/images/icons/priorities/high.svg",
+              "name": "Major",
+              "id": "2"
+            },
+            "issuetype": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issuetype/10028",
+              "id": "10028",
+              "description": "Synthetic text 373",
+              "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/universal_avatar/view/type/issuetype/avatar/10307?size=medium",
+              "name": "Epic",
+              "subtask": false,
+              "avatarId": 10307,
+              "entityId": "f7e1b21b-2d58-480b-b682-de523d77b279",
+              "hierarchyLevel": 1
+            }
+          }
+        },
+        "creator": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+          "accountId": "5fc503d7d670b8006ef1d374",
+          "emailAddress": "carol@example.com",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+          },
+          "displayName": "Carol Example",
+          "active": true,
+          "timeZone": "Europe/Madrid",
+          "accountType": "atlassian"
+        },
+        "created": "2026-10-26T16:49:41.014+0100",
+        "description": "Synthetic text 391",
+        "reporter": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+          "accountId": "5fc503d7d670b8006ef1d374",
+          "emailAddress": "carol@example.com",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+          },
+          "displayName": "Carol Example",
+          "active": true,
+          "timeZone": "Europe/Madrid",
+          "accountType": "atlassian"
+        },
+        "assignee": null,
+        "updated": "2026-11-10T18:16:23.951+0100",
+        "status": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/status/10030",
+          "description": "",
+          "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/",
+          "name": "To Do",
+          "id": "10030",
+          "statusCategory": {
+            "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/statuscategory/2",
+            "id": 2,
+            "key": "new",
+            "colorName": "blue-gray",
+            "name": "To Do"
+          }
+        }
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "292107",
+      "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issue/292107",
+      "key": "ABC-9918",
+      "changelog": {
+        "startAt": 0,
+        "maxResults": 4,
+        "total": 4,
+        "histories": [
+          {
+            "id": "2318884",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-10T17:50:34.883+0100",
+            "items": [
+              {
+                "field": "Link",
+                "fieldtype": "jira",
+                "from": null,
+                "fromString": null,
+                "to": "REL-4363",
+                "toString": "Synthetic text 394"
+              }
+            ]
+          },
+          {
+            "id": "2318879",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-10T17:50:22.963+0100",
+            "items": [
+              {
+                "field": "summary",
+                "fieldtype": "jira",
+                "fieldId": "summary",
+                "from": null,
+                "fromString": "Synthetic text 395",
+                "to": null,
+                "toString": "Synthetic text 396"
+              },
+              {
+                "field": "description",
+                "fieldtype": "jira",
+                "fieldId": "description",
+                "from": null,
+                "fromString": "Synthetic text 397",
+                "to": null,
+                "toString": "Synthetic text 398"
+              }
+            ]
+          },
+          {
+            "id": "2273573",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-03T17:32:27.005+0100",
+            "items": [
+              {
+                "field": "Rank",
+                "fieldtype": "custom",
+                "fieldId": "customfield_10019",
+                "from": "",
+                "fromString": "",
+                "to": "",
+                "toString": "Synthetic text 385"
+              }
+            ]
+          },
+          {
+            "id": "2273571",
+            "author": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+              "accountId": "5fc503d7d670b8006ef1d374",
+              "emailAddress": "carol@example.com",
+              "avatarUrls": {
+                "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+                "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+                "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+                "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+              },
+              "displayName": "Carol Example",
+              "active": true,
+              "timeZone": "Europe/Madrid",
+              "accountType": "atlassian"
+            },
+            "created": "2026-11-03T17:32:26.369+0100",
+            "items": [
+              {
+                "field": "Sprint",
+                "fieldtype": "custom",
+                "fieldId": "customfield_10020",
+                "from": "",
+                "fromString": "",
+                "to": "8839",
+                "toString": "Synthetic text 386"
+              }
+            ]
+          }
+        ]
+      },
+      "fields": {
+        "summary": "Synthetic text 396",
+        "issuetype": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issuetype/10026",
+          "id": "10026",
+          "description": "Synthetic text 388",
+          "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/universal_avatar/view/type/issuetype/avatar/10318?size=medium",
+          "name": "Task",
+          "subtask": false,
+          "avatarId": 10318,
+          "entityId": "411b595a-cfa2-468f-b016-4188439b1392",
+          "hierarchyLevel": 0
+        },
+        "parent": {
+          "id": "276476",
+          "key": "ABC-9867",
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issue/276476",
+          "fields": {
+            "summary": "Synthetic text 371",
+            "status": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/status/10031",
+              "description": "Synthetic text 372",
+              "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/",
+              "name": "Synthetic text 360",
+              "id": "10031",
+              "statusCategory": {
+                "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/statuscategory/4",
+                "id": 4,
+                "key": "indeterminate",
+                "colorName": "yellow",
+                "name": "Synthetic text 360"
+              }
+            },
+            "priority": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/priority/2",
+              "iconUrl": "https://example.atlassian.net/images/icons/priorities/high.svg",
+              "name": "Major",
+              "id": "2"
+            },
+            "issuetype": {
+              "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/issuetype/10028",
+              "id": "10028",
+              "description": "Synthetic text 373",
+              "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/universal_avatar/view/type/issuetype/avatar/10307?size=medium",
+              "name": "Epic",
+              "subtask": false,
+              "avatarId": 10307,
+              "entityId": "f7e1b21b-2d58-480b-b682-de523d77b279",
+              "hierarchyLevel": 1
+            }
+          }
+        },
+        "creator": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+          "accountId": "5fc503d7d670b8006ef1d374",
+          "emailAddress": "carol@example.com",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+          },
+          "displayName": "Carol Example",
+          "active": true,
+          "timeZone": "Europe/Madrid",
+          "accountType": "atlassian"
+        },
+        "created": "2026-10-26T16:49:33.997+0100",
+        "description": "Synthetic text 398",
+        "reporter": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/user?accountId=5fc503d7d670b8006ef1d374",
+          "accountId": "5fc503d7d670b8006ef1d374",
+          "emailAddress": "carol@example.com",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/48",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/24",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/16",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/5fc503d7d670b8006ef1d374/1afaf669-2cb9-4c43-9592-be151efc49d6/32"
+          },
+          "displayName": "Carol Example",
+          "active": true,
+          "timeZone": "Europe/Madrid",
+          "accountType": "atlassian"
+        },
+        "assignee": null,
+        "updated": "2026-11-10T17:50:34.883+0100",
+        "status": {
+          "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/status/10030",
+          "description": "",
+          "iconUrl": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/",
+          "name": "To Do",
+          "id": "10030",
+          "statusCategory": {
+            "self": "https://api.atlassian.com/ex/jira/00000000-0000-0000-0000-000000000000/rest/api/2/statuscategory/2",
+            "id": 2,
+            "key": "new",
+            "colorName": "blue-gray",
+            "name": "To Do"
+          }
+        }
+      }
+    }
+  ],
+  "nextPageToken": "Ck1jcmVhdGVkJmNyZWF0ZWQmT1JERVJfREVTQyNMb25nJk1UYzVNekF5T1RjM016azVOdz09JVN0cmluZyZRa3RKJUludCZPVGt4T0E9PRAFGLCEq8yeNCIncGFyZW50ID0gQktJLTk4NjcgT1JERVIgQlkgY3JlYXRlZCBERVNDKgJbXQ==",
+  "isLast": false
+}

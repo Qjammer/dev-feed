@@ -1,0 +1,73 @@
+{
+  "commits": [
+    {
+      "author": {
+        "login": "bob"
+      },
+      "commit": {
+        "author": {
+          "date": "2026-11-14T16:51:19Z",
+          "name": "Bob Example"
+        },
+        "committer": {
+          "date": "2026-11-14T16:51:19Z"
+        },
+        "message": "Synthetic text 480"
+      },
+      "html_url": "https://github.com/Example-Org/reports/commit/ee4e031f4c9a3b762e270db13fd2a5eaa638202e",
+      "sha": "ee4e031f4c9a3b762e270db13fd2a5eaa638202e"
+    },
+    {
+      "author": {
+        "login": "bob"
+      },
+      "commit": {
+        "author": {
+          "date": "2026-11-17T12:49:09Z",
+          "name": "Bob Example"
+        },
+        "committer": {
+          "date": "2026-11-17T12:49:09Z"
+        },
+        "message": "Synthetic text 481"
+      },
+      "html_url": "https://github.com/Example-Org/reports/commit/af27071b9b75e906cef882a57a090e3921e72a0c",
+      "sha": "af27071b9b75e906cef882a57a090e3921e72a0c"
+    },
+    {
+      "author": {
+        "login": "bob"
+      },
+      "commit": {
+        "author": {
+          "date": "2026-11-17T12:50:20Z",
+          "name": "Bob Example"
+        },
+        "committer": {
+          "date": "2026-11-17T12:50:20Z"
+        },
+        "message": "Synthetic text 482"
+      },
+      "html_url": "https://github.com/Example-Org/reports/commit/01ae27cc60427473449163c9ac0c3f65f4784fdc",
+      "sha": "01ae27cc60427473449163c9ac0c3f65f4784fdc"
+    },
+    {
+      "author": {
+        "login": "bob"
+      },
+      "commit": {
+        "author": {
+          "date": "2026-11-17T15:26:16Z",
+          "name": "bob"
+        },
+        "committer": {
+          "date": "2026-11-17T15:26:16Z"
+        },
+        "message": "Synthetic text 483"
+      },
+      "html_url": "https://github.com/Example-Org/reports/commit/9ce960db520fff0d32c470c95f20fcda54e69d80",
+      "sha": "9ce960db520fff0d32c470c95f20fcda54e69d80"
+    }
+  ],
+  "total_commits": 4
+}

@@ -1,0 +1,43 @@
+{
+  "build_number": 6866,
+  "completed_on": "2026-11-19T08:52:34.244563504Z",
+  "created_on": "2026-11-19T08:32:21.938534472Z",
+  "creator": {
+    "display_name": "Alice Example",
+    "uuid": "{d081eec8-2c51-4d24-b70d-cd6dce4c7e7a}"
+  },
+  "run_number": 1,
+  "state": {
+    "name": "COMPLETED",
+    "result": {
+      "name": "SUCCESSFUL",
+      "type": "pipeline_state_completed_successful"
+    },
+    "type": "pipeline_state_completed"
+  },
+  "target": {
+    "commit": {
+      "hash": "10f4591955d5eb79795c318389391006dd062852",
+      "links": {
+        "html": {
+          "href": "https://bitbucket.org/example-team/example-pipelines/commits/10f4591955d5eb79795c318389391006dd062852"
+        },
+        "self": {
+          "href": "https://api.bitbucket.org/2.0/repositories/example-team/example-pipelines/commit/10f4591955d5eb79795c318389391006dd062852"
+        }
+      },
+      "type": "commit"
+    },
+    "ref_name": "main",
+    "ref_type": "branch",
+    "selector": {
+      "pattern": "main",
+      "type": "branches"
+    },
+    "type": "pipeline_ref_target"
+  },
+  "trigger": {
+    "name": "PUSH"
+  },
+  "uuid": "{80f81ce4-fbe1-49ff-81fc-8a664eb42ea0}"
+}

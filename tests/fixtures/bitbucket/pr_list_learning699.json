@@ -1,0 +1,70 @@
+{
+  "values": [
+    {
+      "author": {
+        "display_name": "Alice Example",
+        "nickname": "Alice Example",
+        "uuid": "{d081eec8-2c51-4d24-b70d-cd6dce4c7e7a}"
+      },
+      "closed_by": {
+        "display_name": "Bob Example",
+        "nickname": "Bob Example",
+        "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+      },
+      "comment_count": 0,
+      "created_on": "2026-10-20T15:36:42.933293+00:00",
+      "description": "Synthetic text 342",
+      "destination": {
+        "branch": {
+          "name": "master"
+        },
+        "repository": {
+          "full_name": "example-team/learning"
+        }
+      },
+      "id": 699,
+      "links": {
+        "html": {
+          "href": "https://bitbucket.org/example-team/learning/pull-requests/699"
+        }
+      },
+      "participants": [
+        {
+          "approved": true,
+          "role": "REVIEWER",
+          "state": "approved",
+          "user": {
+            "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+          }
+        },
+        {
+          "approved": true,
+          "role": "REVIEWER",
+          "state": "approved",
+          "user": {
+            "uuid": "{4717e213-c1d8-44c4-aa03-c39687000e0e}"
+          }
+        }
+      ],
+      "reviewers": [
+        {
+          "uuid": "{c33e643b-a987-4cfc-9f19-83a794947c73}"
+        },
+        {
+          "uuid": "{4717e213-c1d8-44c4-aa03-c39687000e0e}"
+        }
+      ],
+      "source": {
+        "branch": {
+          "name": "Synthetic text 343"
+        },
+        "commit": {
+          "hash": "f3500118181b"
+        }
+      },
+      "state": "MERGED",
+      "title": "Synthetic text 344",
+      "updated_on": "2026-10-21T15:06:14.375181+00:00"
+    }
+  ]
+}

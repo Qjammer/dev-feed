@@ -1,0 +1,149 @@
+{
+  "values": [
+    {
+      "completed_on": "2026-11-19T08:56:02.962948152Z",
+      "name": "Bake",
+      "started_on": "2026-11-19T08:54:44.723625593Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_automatic"
+      },
+      "uuid": "{3e39b0f8-0f3d-4bf4-bf27-da4bbb9d0eb7}"
+    },
+    {
+      "completed_on": "2026-11-19T08:57:33.795926457Z",
+      "name": "Check",
+      "started_on": "2026-11-19T08:56:20.764389025Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_automatic"
+      },
+      "uuid": "{2824b39c-3cf3-44d9-8ed7-e52016fd8fae}"
+    },
+    {
+      "completed_on": "2026-11-19T08:57:34.563973686Z",
+      "name": "Synthetic text 345",
+      "started_on": "2026-11-19T08:56:21.829332393Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_automatic"
+      },
+      "uuid": "{9a030a0b-0ce1-4f20-8cbc-669ce40ebc0f}"
+    },
+    {
+      "completed_on": "2026-11-19T08:59:46.642153632Z",
+      "name": "Synthetic text 346",
+      "started_on": "2026-11-19T08:56:21.669285758Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_automatic"
+      },
+      "uuid": "{4d0950b8-9755-4666-a995-7da94c580d2b}"
+    },
+    {
+      "completed_on": "2026-11-19T09:05:17.211725766Z",
+      "name": "Synthetic text 347",
+      "started_on": "2026-11-19T08:56:22.332829618Z",
+      "state": {
+        "name": "COMPLETED",
+        "result": {
+          "name": "SUCCESSFUL",
+          "type": "pipeline_step_state_completed_successful"
+        },
+        "type": "pipeline_step_state_completed"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_automatic"
+      },
+      "uuid": "{0c3860b7-002b-4a18-b601-cb85007d9160}"
+    },
+    {
+      "name": "Synthetic text 348",
+      "state": {
+        "name": "PENDING",
+        "stage": {
+          "name": "PAUSED",
+          "type": "pipeline_step_state_pending_paused"
+        },
+        "type": "pipeline_step_state_pending"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_manual"
+      },
+      "uuid": "{da1a1ada-4b67-45d1-8e87-b3c5af022a76}"
+    },
+    {
+      "name": "Synthetic text 349",
+      "state": {
+        "name": "PENDING",
+        "stage": {
+          "name": "PAUSED",
+          "type": "pipeline_step_state_pending_paused"
+        },
+        "type": "pipeline_step_state_pending"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_manual"
+      },
+      "uuid": "{fbc36ea1-31c8-46a6-b247-f0222b3044e9}"
+    },
+    {
+      "name": "Synthetic text 350",
+      "state": {
+        "name": "PENDING",
+        "stage": {
+          "name": "PENDING",
+          "type": "pipeline_step_state_pending_pending"
+        },
+        "type": "pipeline_step_state_pending"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_automatic"
+      },
+      "uuid": "{2856e40b-f496-4a6e-9f06-8ffb38bffe51}"
+    },
+    {
+      "name": "Synthetic text 351",
+      "state": {
+        "name": "PENDING",
+        "stage": {
+          "name": "PENDING",
+          "type": "pipeline_step_state_pending_pending"
+        },
+        "type": "pipeline_step_state_pending"
+      },
+      "trigger": {
+        "type": "pipeline_step_trigger_manual"
+      },
+      "uuid": "{ca6aa603-f013-4990-b835-23d287382cb4}"
+    }
+  ]
+}
