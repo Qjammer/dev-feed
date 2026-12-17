@@ -16,7 +16,7 @@ import os
 from pathlib import Path
 from typing import TypeVar
 
-from pydantic import BaseModel, ConfigDict, Field, ValidationError, field_validator
+from pydantic import AnyHttpUrl, BaseModel, ConfigDict, Field, ValidationError, field_validator
 
 DEFAULT_IGNORED_FIELDS = frozenset(
     {
@@ -67,7 +67,25 @@ class JiraConfig(BaseModel):
     ignored_fields: frozenset[str] = DEFAULT_IGNORED_FIELDS
 
 
-ProviderConfig = GitHubConfig | BitbucketConfig | JiraConfig
+class ConcourseConfig(BaseModel):
+    """Concourse build feeds. Uses an existing `fly` target."""
+
+    model_config = ConfigDict(frozen=True, extra="forbid")
+
+    url: AnyHttpUrl
+    target: str = Field(min_length=1)
+
+    @field_validator("url")
+    @classmethod
+    def _origin(cls, url: AnyHttpUrl) -> AnyHttpUrl:
+        if url.path not in (None, "/") or any(
+            part is not None for part in (url.username, url.password, url.query, url.fragment)
+        ):
+            raise ValueError("use the Concourse origin, e.g. https://ci.example.com")
+        return url
+
+
+ProviderConfig = GitHubConfig | BitbucketConfig | JiraConfig | ConcourseConfig
 ProviderT = TypeVar("ProviderT", bound=BaseModel)
 
 
@@ -122,6 +140,10 @@ class Settings(BaseModel):
     @property
     def jira(self) -> JiraConfig | None:
         return self._provider(JiraConfig)
+
+    @property
+    def concourse(self) -> ConcourseConfig | None:
+        return self._provider(ConcourseConfig)
 
 
 class SettingsError(Exception):

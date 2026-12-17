@@ -13,6 +13,7 @@ from fastapi.responses import PlainTextResponse, Response
 from starlette.middleware.base import RequestResponseEndpoint
 
 from dev_feed.bitbucket import router as bitbucket
+from dev_feed.concourse import router as concourse
 from dev_feed.feeds import HostUnavailable, NotFound
 from dev_feed.github import router as github
 from dev_feed.http import NotAFeed
@@ -22,8 +23,8 @@ from dev_feed.service import Services
 log = logging.getLogger("dev_feed.app")
 
 NOT_A_FEED = "Not a dev-feed feed. See /openapi.json or the README for the feed URLs.\n"
-DESCRIPTION = """Atom feeds of GitHub and Bitbucket PRs, branches and CI runs, of GitHub issues, and of Jira issues and
-sprints.
+DESCRIPTION = """Atom feeds of GitHub and Bitbucket PRs, branches and CI runs, GitHub issues, Jira issues and sprints,
+and Concourse builds.
 
 A feed's URL is the thing's own URL with `https://` replaced by `http://127.0.0.1:8471/`: the feed of
 `https://github.com/o/r/pull/1` is `http://127.0.0.1:8471/github.com/o/r/pull/1`. A request refreshes the feed from its
@@ -90,6 +91,8 @@ def create_app(services: Services, activity: Activity) -> FastAPI:
         app.include_router(bitbucket.router)
     if services.jira is not None:
         app.include_router(jira.router)
+    if services.concourse is not None:
+        app.include_router(concourse.router, prefix=f"/{services.concourse.site}")
     app.add_exception_handler(404, _not_a_feed)
     app.add_exception_handler(RequestValidationError, _not_a_feed)
     app.add_exception_handler(NotAFeed, _not_a_feed)

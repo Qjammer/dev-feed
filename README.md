@@ -1,9 +1,9 @@
 # dev-feed
 
-Serves the activity of GitHub and Bitbucket pull requests, branches and CI runs, of GitHub issues, and of Jira issues
-and sprints, as Atom feeds, on `http://127.0.0.1:8471/`. A feed is fetched from its host when it's requested, so the hosts only see
-requests for what somebody follows. Read-only; it uses the existing `gh` and `bkt` logins, and a read-only Jira API
-token through `secsh` (below). Python 3.12 with FastAPI under uvicorn, in a `.venv` managed by `uv`.
+Serves the activity of GitHub and Bitbucket pull requests, branches and CI runs, GitHub issues, Jira issues and sprints,
+and Concourse builds as Atom feeds on `http://127.0.0.1:8471/`. A feed is fetched from its host when it's requested, so
+the hosts only see requests for what somebody follows. Read-only; it uses the existing `gh`, `bkt` and `fly` logins, and
+a read-only Jira API token through `secsh` (below). Python 3.12 with FastAPI under uvicorn, in a `.venv` managed by `uv`.
 
 ```bash
 make test        # unit tests (recorded fixtures, no network), through uv
@@ -24,12 +24,13 @@ Settings live in a Python file at `~/.config/dev-feed/settings.py` (`$XDG_CONFIG
 
 ```python
 # ~/.config/dev-feed/settings.py
-from dev_feed.config import BitbucketConfig, GitHubConfig, JiraConfig, Settings
+from dev_feed.config import BitbucketConfig, ConcourseConfig, GitHubConfig, JiraConfig, Settings
 
 settings = Settings(
     providers=[
         GitHubConfig(),
         BitbucketConfig(),
+        ConcourseConfig(url="https://concourse.devcouncil.org", target="homelab"),
         JiraConfig(
             site="example.atlassian.net",
             cloud_id="…",  # api.atlassian.com/ex/jira/<cloud id>
@@ -47,14 +48,15 @@ server's "not a dev-feed feed" 404):
 |---|---|
 | `GitHubConfig()` | a `gh` login |
 | `BitbucketConfig()` | a `bkt` login |
+| `ConcourseConfig(url=…, target=…)` | an existing `fly` target for that URL, and `curl` for individual builds |
 | `JiraConfig(site=…, cloud_id=…, email=…)` | `DEV_FEED_JIRA_TOKEN` in the environment and `secsh` (below) |
 
 Settings not written in the file use their defaults; the available fields and their defaults are in
 `dev_feed/config.py` (port, cache time, idle exit, feed sizes, timeouts, and `JiraConfig`'s `ignored_fields`).
 `DEV_FEED_HOME` overrides the state directory.
 
-Credentials never go in the settings file; they come from the environment. GitHub and Bitbucket use the `gh` and `bkt`
-CLI logins. Jira needs `DEV_FEED_JIRA_TOKEN`, the `secsh` reference of its read-only API token, e.g. `local:<item>.<field>`.
+Credentials never go in the settings file. GitHub, Bitbucket and Concourse use the `gh`, `bkt` and `fly` CLI logins.
+Jira needs `DEV_FEED_JIRA_TOKEN`, the `secsh` reference of its read-only API token, e.g. `local:<item>.<field>`.
 
 ## Feeds
 
@@ -74,6 +76,8 @@ A feed's URL is the thing's own URL with `https://` replaced by `http://127.0.0.
 | new issues in a project | the project's URL + `/issue/new`: `http://127.0.0.1:8471/example.atlassian.net/browse/PROJ/issue/new` | the creation of each issue, of every type (filter epics with `issuetype:Epic`) |
 | new sprints in a project | the project's URL + `/sprint/new` | the creation of each sprint |
 | one sprint | `http://127.0.0.1:8471/example.atlassian.net/sprint/42`: the sprint id, the number at the end of its ARI | its creation, start and completion, and each issue added to it |
+| Concourse pipeline or job | `http://127.0.0.1:8471/concourse.devcouncil.org/teams/main/pipelines/vaultwarden`, or append `/jobs/deploy` for a job | starts and results of recent builds |
+| one Concourse build | append `/builds/4.1` to the job URL for a job build or rerun; or use `http://127.0.0.1:8471/concourse.devcouncil.org/builds/372` with the global build ID | its start and result |
 
 The server's OpenAPI document lists every feed endpoint with its parameters and responses:
 http://127.0.0.1:8471/openapi.json (browsable at http://127.0.0.1:8471/docs).
@@ -188,6 +192,18 @@ feeds) or `sprint` (the sprint's id, in sprint feeds), and `issuetype parent fie
 Types: `issue` (state `created`; `changed`, one entry per field change; `added`, an issue added to the epic or sprint
 whose feed it is in), `comment`, `sprint` (state `created`, `started`, `completed`). Rank changes aren't entries
 (`JIRA_IGNORED_FIELDS`).
+
+### Concourse
+
+Each refresh makes one read-only `fly` call: `fly builds --json` for a pipeline or job, or `fly curl` for an individual
+build. Pipeline and job history is collected from the most recent `feed_max` builds at each refresh. Instanced pipelines
+aren't supported by name; an individual build can still be followed by its global ID. For an HTTP Concourse origin,
+replace `http://` the same way as `https://` when forming the local feed URL.
+
+Entries have type `run` and state `started`, `succeeded`, `failed`, `errored` or `aborted`. Pending builds have no start
+entry until they start; an aborted build with an end time still gets a result. Event IDs are the same across the
+pipeline, job and build feeds, and a rerun has its own build ID. Terms include `run:<build URL>`, `team:<name>`,
+`pipeline:<name>` and `job:<name>` where available, plus `author:<user>` if Concourse records who started it.
 
 ## State
 
